@@ -16,6 +16,14 @@ The latest Connie features and improvements — newest first. Each item links to
 
 ---
 
+## 2026-11-26 · ⚡ A Tidier Parking Lot, and Longer Notes
+
+**What changed:** The Parking Lot can now show each person only their own department's parked items, plus anything they parked themselves, with a line telling them how many items from other departments are not shown. Administrators still see everything, and a parked item still comes back the normal way when the customer replies. Staff notes on a finished task can now be 250 characters instead of 100.
+
+🔗 [Parking a Task](https://docs.connie.one/end-users/staff-agents/parking-tasks#department-view)
+
+---
+
 ## 2026-11-15 · 🔧 Caller Profiles Stay With the Right Call, and Stay Private
 
 **What changed:** After a call was transferred and came back to the same staff member, ThreadConnect could keep showing the previous caller's profile on the next task until the page was reloaded. Each task now shows only its own caller's profile. Caller profiles also now load only for staff signed in to ThreadConnect.

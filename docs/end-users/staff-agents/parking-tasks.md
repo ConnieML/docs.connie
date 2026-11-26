@@ -77,6 +77,17 @@ To see what's parked, click the **🚗 car icon** in the left menu. This opens y
 | **Channel** | Email, Chat, SMS, etc. |
 | **Action** | Reactivate or Close |
 
+### Seeing your own department's parked items {#department-view}
+
+Your organization can choose to have the Parking Lot show each person only the items for their own department, so a busy lot is easier to read. When this is on:
+
+- You see items for the departments you work in, plus anything **you** parked yourself.
+- Administrators see everything.
+- A line under the list tells you how many items from other departments are not shown, so you know the lot is not empty.
+- An item with no department always shows for everyone, so nothing gets lost.
+
+This only tidies the view. A parked item still comes back the normal way when the customer replies.
+
 ---
 
 ## Bringing a parked task back
