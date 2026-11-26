@@ -34,7 +34,7 @@ A real example from a multi-program deployment (NSS):
 | Team | Who's on it | Typical use |
 |---|---|---|
 | RAMP | RAMP-program staff | Supervisor watching RAMP intake load |
-| PCA | PCA-program staff | Supervisor watching PCA capacity |
+| In Home Services | In Home Services staff | Supervisor watching In Home Services capacity |
 | H2H | H2H program staff (Hospital-to-Home) | Cross-shift coverage view |
 | ADC-Jones | ADC Jones location staff | Site supervisor at Jones |
 | ADC-Henderson | ADC Henderson location staff | Site supervisor at Henderson |
@@ -57,7 +57,7 @@ The mental model: **teams answer "who reports to which supervisor"; queues answe
 
 Common queue patterns:
 
-- **One queue per program × channel** — e.g. *PCA-Voice*, *PCA-Webchat*, *RAMP-Voice*. An agent matches by holding the program skill (*PCA*) and the channel skill (*Voice*).
+- **One queue per program × channel** — e.g. *In Home Services-Voice*, *In Home Services-Webchat*, *RAMP-Voice*. An agent matches by holding the program skill (*In Home Services*) and the channel skill (*Voice*).
 - **Language-overlay queues** — *Spanish-Voice* runs in parallel with the general voice queue. Agents with the *Spanish* skill match both; agents without it match only the general queue.
 - **Overflow queues** — catch tasks that have waited longer than a threshold and route them to a broader pool. Useful for unstaffed nights and weekends.
 

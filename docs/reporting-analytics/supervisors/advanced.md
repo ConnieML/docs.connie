@@ -21,7 +21,7 @@ See **[Concepts & Glossary](/reporting-analytics/concepts-glossary)** for all me
 ## Intended H2 outline
 
 ## Program-Specific Report Pulls
-<!-- Scope a report to one program/department (H2H / PCA / RAMP / Admin) for funder or board reporting. -->
+<!-- Scope a report to one program/department (H2H / In Home Services / RAMP / Admin) for funder or board reporting. -->
 
 ## connie.plus Dashboards
 <!-- Where Advanced lives: the connie.plus Datacenter (connie.plus/data-center). Reference the Lifeline CIE/SDOH demo dashboard. -->

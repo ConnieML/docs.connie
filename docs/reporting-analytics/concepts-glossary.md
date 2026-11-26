@@ -66,7 +66,7 @@ The defining capability of ThreadConnect reporting. Every report lets you move f
 
 ```
 KPI (e.g. "Avg Handle Time: 4:32")
-  → grouped by a dimension (e.g. by Department → PCA)
+  → grouped by a dimension (e.g. by Department → In Home Services)
     → a list of conversations in that group
       → one conversation segment (talk, hold, wrap, transfer…)
 ```
@@ -138,7 +138,7 @@ The **axes** you group and filter reports by. (Insights carries 235 attributes t
 
 | Dimension | What it groups by |
 |---|---|
-| **Department** | The program a worker belongs to (e.g. Admin / H2H / PCA / RAMP). The cleanest grouping for program-level rollups. |
+| **Department** | The program a worker belongs to (e.g. Admin / H2H / In Home Services / RAMP). The cleanest grouping for program-level rollups. |
 | **Handling Department** | The department that actually handled the conversation. |
 | **Agent Team** / **Handling Team** | Team-level groupings. <!-- S11: messier than Department — fragmented values; prefer Department for program rollups. --> |
 | **Queue** | The TaskQueue a conversation routed through. |

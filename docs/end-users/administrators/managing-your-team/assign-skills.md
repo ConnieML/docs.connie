@@ -17,7 +17,7 @@ ThreadConnect deployments typically organize skills along three axes. Most agent
 | Skill axis | Examples | Used to route by… |
 |---|---|---|
 | **Language** | *Spanish*, *English*, *Vietnamese*, *ASL* | The caller's language preference, detected at intake or self-selected |
-| **Program** | *Nursing*, *Intake*, *PCA*, *RAMP*, *ADC*, *H2H* | Which program or service line the work belongs to |
+| **Program** | *Nursing*, *Intake*, *In Home Services*, *RAMP*, *ADC*, *H2H* | Which program or service line the work belongs to |
 | **Channel** | *Voice*, *Webchat*, *SMS*, *Email*, *Fax*, *Whatsapp* | Which communication channel the work arrived on |
 
 A new bilingual intake nurse at NSS, for example, might carry: *Spanish*, *English*, *Nursing*, *Intake*, *Voice*, *Webchat* — six skills, two from each axis. That's normal.
