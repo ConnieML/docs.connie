@@ -16,6 +16,14 @@ The latest Connie features and improvements — newest first. Each item links to
 
 ---
 
+## 2026-12-02 · ✨ Traveling Task Notes: Your Note Goes With the Task
+
+**What changed:** When a voicemail, fax, web form or email is transferred to a coworker or a department, the notes written on it now go with it. The person who picks it up sees a **Previous Notes** box at the top of the task showing who wrote each note and when, and adds their own note the usual way. Notes are typed where they always were, nothing is sent to the caller, and reports are unchanged. Live phone calls come in a later update.
+
+🔗 [Notes travel with the task](https://docs.connie.one/end-users/staff-agents/task-sender#notes-travel-with-the-task)
+
+---
+
 ## 2026-11-26 · ⚡ A Tidier Parking Lot, and Longer Notes
 
 **What changed:** The Parking Lot can now show each person only their own department's parked items, plus anything they parked themselves, with a line telling them how many items from other departments are not shown. Administrators still see everything, and a parked item still comes back the normal way when the customer replies. Staff notes on a finished task can now be 250 characters instead of 100.

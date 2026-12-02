@@ -75,6 +75,22 @@ flowchart LR
 
 *The Transfer box on a web form. Here the department is closed, so ThreadConnect asks before sending (see below).*
 
+### Notes travel with the task
+
+When you transfer a voicemail, fax, web form or email, the note you wrote goes with it.
+
+- The Transfer box has a **Notes** field. Anything you already typed on the Notes tab is filled in for you, so you don't type it twice.
+- The person who picks the task up sees a **Previous Notes** box at the top of the task, on the Info tab and on the Notes tab. Each line shows who wrote the note, the date and time, and the note itself.
+- They add their own note the usual way. Yours is not changed. If the task moves again, every earlier note goes along, oldest first.
+- Previous Notes can be read but not edited, and nothing in them is sent to the caller. Each note is still limited to 250 characters.
+- If nobody wrote a note, there is no Previous Notes box.
+
+Notes on live phone calls do not travel yet. That comes in a later update.
+
+:::note Don't see Previous Notes?
+Traveling notes are switched on for each organization by the ThreadConnect team. After it is switched on, reload ThreadConnect once.
+:::
+
 ## How to Hand off or Refer out
 
 1. Press **Send**, then **Hand off** (coworker without ThreadConnect) or **Refer out** (another organization).
