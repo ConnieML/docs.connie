@@ -16,6 +16,14 @@ The latest Connie features and improvements — newest first. Each item links to
 
 ---
 
+## 2026-12-08 · ✨ Add a Note When You Hand Off or Refer Out
+
+**What changed:** When you hand off or refer out a voicemail, fax, web form or email, you can now type a short note (up to 250 characters) for the person you are sending it to. It appears at the top of their email under "Note from" and your name, and if your login has an address at your organization, their reply comes straight back to you. The note is also added to your Notes tab for wrap-up.
+
+🔗 [Add a note for the person](https://docs.connie.one/end-users/staff-agents/task-sender#add-a-note-for-the-person)
+
+---
+
 ## 2026-12-02 · ✨ Traveling Task Notes: Your Note Goes With the Task
 
 **What changed:** When a voicemail, fax, web form or email is transferred to a coworker or a department, the notes written on it now go with it. The person who picks it up sees a **Previous Notes** box at the top of the task showing who wrote each note and when, and adds their own note the usual way. Notes are typed where they always were, nothing is sent to the caller, and reports are unchanged. Live phone calls come in a later update.

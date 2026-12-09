@@ -95,10 +95,20 @@ Traveling notes are switched on for each organization by the ThreadConnect team.
 
 1. Press **Send**, then **Hand off** (coworker without ThreadConnect) or **Refer out** (another organization).
 2. Pick the person from the list.
-3. Press **Send**. ThreadConnect asks you to check: *"This closes the task in ThreadConnect. Nobody here will be reminded about it."* Press **Send** again to confirm.
-4. Pick a disposition in wrap-up and press **Complete**.
+3. If you like, type a short **note** for them (see below).
+4. Press **Send**. ThreadConnect asks you to check: *"This closes the task in ThreadConnect. Nobody here will be reminded about it."* Press **Send** again to confirm.
+5. Pick a disposition in wrap-up and press **Complete**.
 
 The person receives an email with everything attached: the recording and transcript for a voicemail, the document for a fax or form, or the full email with its attachments.
+
+### Add a note for the person
+
+Under the person's name there is a **Note (optional)** box. Use it to tell them why you are sending it, for example *"Caller asked about Tuesday's pickup, please call her back."*
+
+- Up to **250 characters**.
+- The note appears at the **top of the email**, under **"Note from"** and your name.
+- Your note is also added to your **Notes** tab for wrap-up, below anything you had already typed. You can change it before you press **Complete**.
+- Leave it empty if you have nothing to add. The email goes out as before.
 
 ### Who shows up in the list?
 
@@ -124,7 +134,7 @@ Good to know: ThreadConnect only warns about **closed** departments. If a depart
 ## Good to know
 
 - **Hand off and Refer out close the task in ThreadConnect.** ThreadConnect will not remind anyone or follow up.
-- **Replies to that email do not come back into ThreadConnect.** It is sent from a ThreadConnect address, not from your own inbox. If you need an answer, ask the person to call or email you directly. (If the client who first wrote to you writes in again, that arrives as a **new task**.)
+- **Replies to that email do not come back into ThreadConnect.** If your ThreadConnect login has an email address at your own organization, a reply goes **straight to your own inbox**. If it does not, the reply goes nowhere, so ask the person to call or email you directly. (If the client who first wrote to you writes in again, that arrives as a **new task**.)
 - **A contact with no email** will not appear under Hand off or Refer out. Ask your admin to add one.
 - **Every move is recorded** on the task: what was transferred, handed off or referred out, by whom and when.
 
