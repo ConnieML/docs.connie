@@ -16,6 +16,14 @@ The latest Connie features and improvements — newest first. Each item links to
 
 ---
 
+## 2026-12-11 · 📚 Seeing "Oops!, something went wrong" at Sign-In? Use Your ThreadConnect Address
+
+**What changed:** If a saved bookmark of the sign-in page shows "Oops!, something went wrong", nothing is wrong with your account. That saved page expires after one use. Type your organization's ThreadConnect address fresh (or use login.threadconnect.com), then replace the old bookmark. The FAQ now covers this, and the password-reset steps now point to your ThreadConnect address.
+
+🔗 [Sign-in error: "Oops!, something went wrong"](https://docs.connie.one/end-users/staff-agents/faq#oops-something-went-wrong)
+
+---
+
 ## 2026-12-08 · ✨ Add a Note When You Hand Off or Refer Out
 
 **What changed:** When you hand off or refer out a voicemail, fax, web form or email, you can now type a short note (up to 250 characters) for the person you are sending it to. It appears at the top of their email under "Note from" and your name, and if your login has an address at your organization, their reply comes straight back to you. The note is also added to your Notes tab for wrap-up.

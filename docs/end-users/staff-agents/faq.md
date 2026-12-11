@@ -10,10 +10,24 @@ Quick answers to common questions about using ThreadConnect as a staff agent.
 
 ## 🔐 Account & Access
 
+<a id="oops-something-went-wrong"></a>
+<details>
+<summary>I see "Oops!, something went wrong" before I can sign in</summary>
+
+Your account is fine. This page appears when the browser opens a **saved copy of the sign-in page** (a bookmark or an old tab) instead of ThreadConnect itself. That saved page works only once and then expires, so it can never sign you in again.
+
+1. Type your organization's ThreadConnect address fresh in the browser, for example `yourorg.threadconnect.com`. If you're not sure of it, go to [login.threadconnect.com](https://login.threadconnect.com) and enter your organization.
+2. Sign in as usual.
+3. **Delete the old bookmark** and bookmark your organization's ThreadConnect address instead.
+
+If you still see the error after typing the address fresh, contact your supervisor.
+
+</details>
+
 <details>
 <summary>How do I reset my password?</summary>
 
-1. Click **"Forgot Password"** on the login screen at [https://portal.connie.team](https://portal.connie.team)
+1. Go to your organization's ThreadConnect address (for example `yourorg.threadconnect.com`, or [login.threadconnect.com](https://login.threadconnect.com)) and click **"Forgot Password"** on the login screen
 2. Enter your email address (your username)
 3. Check your email for a password reset link
 4. Click the link and create a new, secure password
