@@ -1,0 +1,272 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "What's New in Connie",
+  "home_page_url": "https://docs.connie.one/whats-new",
+  "feed_url": "https://docs.connie.one/whats-new.json",
+  "items": [
+    {
+      "id": "threadconnect:2026-12-11:seeing-oops-something-went-wrong-at-sign-in-use-your-threadconnect-address",
+      "title": "Seeing \"Oops!, something went wrong\" at Sign-In? Use Your ThreadConnect Address",
+      "date_published": "2026-12-11T00:00:00Z",
+      "tags": [
+        "📚"
+      ],
+      "content_text": "If a saved bookmark of the sign-in page shows \"Oops!, something went wrong\", nothing is wrong with your account. That saved page expires after one use. Type your organization's ThreadConnect address fresh (or use login.threadconnect.com), then replace the old bookmark. The FAQ now covers this, and the password-reset steps now point to your ThreadConnect address.",
+      "url": "https://docs.connie.one/end-users/staff-agents/faq#oops-something-went-wrong",
+      "_changelog": {
+        "project": "threadconnect",
+        "kind": "Docs"
+      }
+    },
+    {
+      "id": "threadconnect:2026-12-08:add-a-note-when-you-hand-off-or-refer-out",
+      "title": "Add a Note When You Hand Off or Refer Out",
+      "date_published": "2026-12-08T00:00:00Z",
+      "tags": [
+        "✨"
+      ],
+      "content_text": "When you hand off or refer out a voicemail, fax, web form or email, you can now type a short note (up to 250 characters) for the person you are sending it to. It appears at the top of their email under \"Note from\" and your name, and if your login has an address at your organization, their reply comes straight back to you. The note is also added to your Notes tab for wrap-up.",
+      "url": "https://docs.connie.one/end-users/staff-agents/task-sender#add-a-note-for-the-person",
+      "_changelog": {
+        "project": "threadconnect",
+        "kind": "New"
+      }
+    },
+    {
+      "id": "threadconnect:2026-12-02:traveling-task-notes-your-note-goes-with-the-task",
+      "title": "Traveling Task Notes: Your Note Goes With the Task",
+      "date_published": "2026-12-02T00:00:00Z",
+      "tags": [
+        "✨"
+      ],
+      "content_text": "When a voicemail, fax, web form or email is transferred to a coworker or a department, the notes written on it now go with it. The person who picks it up sees a Previous Notes box at the top of the task showing who wrote each note and when, and adds their own note the usual way. Notes are typed where they always were, nothing is sent to the caller, and reports are unchanged. Live phone calls come in a later update.",
+      "url": "https://docs.connie.one/end-users/staff-agents/task-sender#notes-travel-with-the-task",
+      "_changelog": {
+        "project": "threadconnect",
+        "kind": "New"
+      }
+    },
+    {
+      "id": "threadconnect:2026-11-26:a-tidier-parking-lot-and-longer-notes",
+      "title": "A Tidier Parking Lot, and Longer Notes",
+      "date_published": "2026-11-26T00:00:00Z",
+      "tags": [
+        "⚡"
+      ],
+      "content_text": "The Parking Lot can now show each person only their own department's parked items, plus anything they parked themselves, with a line telling them how many items from other departments are not shown. Administrators still see everything, and a parked item still comes back the normal way when the customer replies. Staff notes on a finished task can now be 250 characters instead of 100.",
+      "url": "https://docs.connie.one/end-users/staff-agents/parking-tasks#department-view",
+      "_changelog": {
+        "project": "threadconnect",
+        "kind": "Improved"
+      }
+    },
+    {
+      "id": "threadconnect:2026-11-15:caller-profiles-stay-with-the-right-call-and-stay-private",
+      "title": "Caller Profiles Stay With the Right Call, and Stay Private",
+      "date_published": "2026-11-15T00:00:00Z",
+      "tags": [
+        "🔧"
+      ],
+      "content_text": "After a call was transferred and came back to the same staff member, ThreadConnect could keep showing the previous caller's profile on the next task until the page was reloaded. Each task now shows only its own caller's profile. Caller profiles also now load only for staff signed in to ThreadConnect.",
+      "url": "https://docs.connie.one/end-users/staff-agents/getting-started",
+      "_changelog": {
+        "project": "threadconnect",
+        "kind": "Fix"
+      }
+    },
+    {
+      "id": "threadconnect:2026-11-14:threadconnect-now-runs-on-twilio-flex-ui-2-18-1",
+      "title": "ThreadConnect Now Runs on Twilio Flex UI 2.18.1",
+      "date_published": "2026-11-14T00:00:00Z",
+      "tags": [
+        "⚡"
+      ],
+      "content_text": "ThreadConnect moved from an older Twilio Flex UI version, which no longer receives fixes or security updates from Twilio, to Flex UI 2.18.1, the newest supported version. Calls, texts, callbacks, CRM profiles and every ThreadConnect feature work as before. The \"end of life\" warning some staff saw when signing in goes away as each organization's account is updated.",
+      "url": "https://docs.connie.one/end-users/staff-agents/getting-started",
+      "_changelog": {
+        "project": "threadconnect",
+        "kind": "Improved"
+      }
+    },
+    {
+      "id": "threadconnect:2026-10-28:the-playback-machine-is-back-now-with-forms",
+      "title": "The Playback Machine Is Back, Now With Forms",
+      "date_published": "2026-10-28T00:00:00Z",
+      "tags": [
+        "✨"
+      ],
+      "content_text": "The Playback Machine is back, now live for partner organizations. Staff can play a voicemail or open a fax or a signed web form from the last 30 days, all in one list, newest first, with the new forms feed alongside voicemails and faxes. It now shows data only to staff who are signed in to ThreadConnect for their own organization, so there is no public link to it.",
+      "url": "https://docs.connie.one/end-users/staff-agents/playback-machine",
+      "_changelog": {
+        "project": "threadconnect",
+        "kind": "New"
+      }
+    },
+    {
+      "id": "threadconnect:2026-10-07:hold-time-limit-callers-reach-voicemail-instead-of-waiting-indefinitely",
+      "title": "Hold Time Limit: Callers Reach Voicemail Instead of Waiting Indefinitely",
+      "date_published": "2026-10-07T00:00:00Z",
+      "tags": [
+        "✨"
+      ],
+      "content_text": "A program can now set a maximum hold time. When a caller reaches it, Connie asks them to leave a message, and the voicemail arrives in that program's queue with the recording, transcript and email as usual. Every program also gets a safety net: a caller whose place in the queue ends while they are still holding is now sent to voicemail instead of being left on hold music no one can answer.",
+      "url": "https://docs.connie.one/end-users/administrators/channels/voice/voicemail/hold-time-limit",
+      "_changelog": {
+        "project": "threadconnect",
+        "kind": "New"
+      }
+    },
+    {
+      "id": "threadconnect:2026-09-27:connie-task-sender-one-send-button-for-every-task",
+      "title": "Connie Task Sender: One Send Button for Every Task",
+      "date_published": "2026-09-27T00:00:00Z",
+      "tags": [
+        "✨"
+      ],
+      "content_text": "Every task now has one Send button with up to three choices: Transfer to a coworker or department in Connie (Connie keeps track), Hand off by email to a coworker who doesn't use Connie, or Refer out by email to another organization. Connie shows only the choices that fit the task, warns before you transfer to a closed department, and brings any reply back in as a new task.",
+      "url": "https://docs.connie.one/end-users/staff-agents/task-sender",
+      "_changelog": {
+        "project": "threadconnect",
+        "kind": "New"
+      }
+    },
+    {
+      "id": "threadconnect:2026-09-07:callers-reliably-offered-voicemail-and-callback-while-on-hold",
+      "title": "Callers Reliably Offered Voicemail and Callback While on Hold",
+      "date_published": "2026-09-07T00:00:00Z",
+      "tags": [
+        "🔧"
+      ],
+      "content_text": "A caller waiting on hold could be told the option to leave a voicemail or request a callback was \"not available at this time\" — and then, a moment later, be offered it anyway. Choosing it at that point could end the call. Callers are now offered the option consistently, and it works when they take it.",
+      "url": "https://docs.connie.one/end-users/administrators/channels/voice/voicemail/voicemail-options-guide",
+      "_changelog": {
+        "project": "threadconnect",
+        "kind": "Fix"
+      }
+    },
+    {
+      "id": "threadconnect:2026-09-04:send-a-caller-to-voicemail",
+      "title": "Send a Caller to Voicemail",
+      "date_published": "2026-09-04T00:00:00Z",
+      "tags": [
+        "✨"
+      ],
+      "content_text": "When a call is ringing and nobody can take it, an agent can now send that caller straight to voicemail from the task card — instead of leaving them holding. The message comes back to the queue like any other voicemail, with the caller's details attached. It ends the call for the whole team, so Connie asks for confirmation first.",
+      "url": "https://docs.connie.one/end-users/staff-agents/handling-tasks/handling-calls/send-to-voicemail",
+      "_changelog": {
+        "project": "threadconnect",
+        "kind": "New"
+      }
+    },
+    {
+      "id": "threadconnect:2026-07-10:out-of-network-task-hand-offs",
+      "title": "Out-of-Network Task Hand Offs",
+      "date_published": "2026-07-10T00:00:00Z",
+      "tags": [
+        "✨"
+      ],
+      "content_text": "Agents can now hand off a voicemail, fax, or form task to an outside partner organization — Connie emails them the recording + transcript (or the PDF) as a referral. (Async tasks can also be transferred in-network to another Connie queue.)",
+      "url": "https://docs.connie.one/end-users/staff-agents/handing-off-tasks",
+      "_changelog": {
+        "project": "threadconnect",
+        "kind": "New"
+      }
+    },
+    {
+      "id": "threadconnect:2026-06-29:connie-contacts",
+      "title": "Connie Contacts",
+      "date_published": "2026-06-29T00:00:00Z",
+      "tags": [
+        "📇"
+      ],
+      "content_text": "Connie now has a built-in contacts directory — recent contacts, your own personal contacts, and shared team contacts, right inside Connie. Search, view, and click-to-dial any contact, and (where transfers are enabled) reach them on a cold or warm transfer.",
+      "url": "https://docs.connie.one/getting-started/feature-library/overview2/contacts#overview",
+      "_changelog": {
+        "project": "threadconnect"
+      }
+    },
+    {
+      "id": "threadconnect:2026-06-25:demo-task-launcher",
+      "title": "Demo Task Launcher",
+      "date_published": "2026-06-25T00:00:00Z",
+      "tags": [
+        "✨"
+      ],
+      "content_text": "A self-serve, PIN-gated Demo Task Launcher that fires real practice tasks — voicemail, email, fax, and voice — into a Connie training desk. Pair it to your phone with a quick QR scan and run a hands-on demo or agent-training session in seconds.",
+      "_changelog": {
+        "project": "threadconnect",
+        "kind": "New"
+      }
+    },
+    {
+      "id": "threadconnect:2026-06-22:connie-task-alerts",
+      "title": "Connie Task Alerts",
+      "date_published": "2026-06-22T00:00:00Z",
+      "tags": [
+        "✨"
+      ],
+      "content_text": "Connie can now give agents a friendly desktop pop-up when a new task arrives — so they don't have to watch Connie all day. An admin turns it on for the organization; each agent controls notifications on their own computer.",
+      "url": "https://docs.connie.one/end-users/staff-agents/task-alerts",
+      "_changelog": {
+        "project": "threadconnect",
+        "kind": "New"
+      }
+    },
+    {
+      "id": "threadconnect:2026-06-03:documentation-overhaul-reporting-role-guides-faqs",
+      "title": "Documentation overhaul — Reporting, role guides & FAQs",
+      "date_published": "2026-06-03T00:00:00Z",
+      "tags": [
+        "📚"
+      ],
+      "content_text": "A multi-day rebuild of Connie's documentation — a brand-new Reporting & Analytics section, humanized role guides, a consistent FAQ system, and a cleaner vault. Plain language throughout, for the people who actually use Connie.",
+      "url": "https://docs.connie.one/reporting-analytics",
+      "_changelog": {
+        "project": "threadconnect",
+        "kind": "Docs"
+      }
+    },
+    {
+      "id": "threadconnect:2026-05-29:reporting-query-display-updates",
+      "title": "Reporting — query & display updates",
+      "date_published": "2026-05-29T00:00:00Z",
+      "tags": [
+        "⚡"
+      ],
+      "content_text": "Reporting query and display updates based on partner feedback — cleaner queries and a clearer at-a-glance view of the numbers that matter.",
+      "url": "https://docs.connie.one/reporting-analytics",
+      "_changelog": {
+        "project": "threadconnect",
+        "kind": "Improved"
+      }
+    },
+    {
+      "id": "threadconnect:2026-05-29:agent-parking-lot-fully-updated",
+      "title": "Agent Parking Lot — fully updated",
+      "date_published": "2026-05-29T00:00:00Z",
+      "tags": [
+        "⚡"
+      ],
+      "content_text": "A fully updated agent Parking Lot — park a conversation you're waiting on, see it in the shared lot, and pick it back up (or close it) cleanly.",
+      "url": "https://docs.connie.one/end-users/staff-agents/parking-tasks#your-parking-lot",
+      "_changelog": {
+        "project": "threadconnect",
+        "kind": "Improved"
+      }
+    },
+    {
+      "id": "threadconnect:2026-05-29:intelligent-canned-responses",
+      "title": "Intelligent (Canned) Responses",
+      "date_published": "2026-05-29T00:00:00Z",
+      "tags": [
+        "⚡"
+      ],
+      "content_text": "Intelligent (canned) responses for chat — insert ready-made replies so agents handle common questions faster and more consistently.",
+      "url": "https://docs.connie.one/end-users/staff-agents/handling-tasks/handling-chat/using-canned-responses",
+      "_changelog": {
+        "project": "threadconnect",
+        "kind": "Improved"
+      }
+    }
+  ]
+}
