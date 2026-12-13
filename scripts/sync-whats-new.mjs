@@ -60,8 +60,8 @@ function buildFeed(body) {
     const link = block.match(/^🔗.*?\]\((https:\/\/[^)\s]+)\)/m);
     const item = { id, title, date_published: `${date}T00:00:00Z`, tags: [tag], content_text: wc ? plain(wc[1]) : '' };
     if (link) item.url = link[1];
-    item._onreb = { project: 'threadconnect' };
-    if (KIND[tag]) item._onreb.kind = KIND[tag];
+    item._changelog = { project: 'threadconnect' };
+    if (KIND[tag]) item._changelog.kind = KIND[tag];
     items.push(item);
   }
   return {
