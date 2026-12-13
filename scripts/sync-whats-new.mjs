@@ -25,6 +25,53 @@ const SRC =
   process.env.CONNIE_VAULT_CHANGELOG ||
   path.resolve(__dirname, '../../../vault/connie-vault/Changelog.md');
 const OUT = path.resolve(__dirname, '../docs/whats-new.md');
+const JSON_OUT = path.resolve(__dirname, '../static/whats-new.json');
+
+const KIND = { '✨': 'New', '⚡': 'Improved', '🔧': 'Fix', '📚': 'Docs' };
+
+// Plain text for JSON: drop markdown emphasis, code ticks and link syntax.
+const plain = (t) =>
+  t
+    .replace(/\[([^\]]*)\]\([^)]*\)/g, '$1')
+    .replace(/[*`]/g, '')
+    .replace(/\s+/g, ' ')
+    .trim();
+
+const slug = (t) =>
+  t
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '');
+
+// JSON Feed 1.1 built from the SAME filtered body that feeds the page.
+function buildFeed(body) {
+  const seen = new Map();
+  const items = [];
+  for (const block of body.split(/^(?=## )/m)) {
+    const m = block.match(/^## (\d{4}-\d{2}-\d{2}) · (\S+) (.+)$/m);
+    if (!m) continue;
+    const [, date, tag, rawTitle] = m;
+    const title = rawTitle.trim();
+    let id = `threadconnect:${date}:${slug(title)}`;
+    const n = (seen.get(id) || 0) + 1;
+    seen.set(id, n);
+    if (n > 1) id += `-${n}`;
+    const wc = block.match(/^\*\*What changed:\*\*\s*([^\n]*(?:\n(?!\s*\n)[^\n]*)*)/m);
+    const link = block.match(/^🔗.*?\]\((https:\/\/[^)\s]+)\)/m);
+    const item = { id, title, date_published: `${date}T00:00:00Z`, tags: [tag], content_text: wc ? plain(wc[1]) : '' };
+    if (link) item.url = link[1];
+    item._onreb = { project: 'threadconnect' };
+    if (KIND[tag]) item._onreb.kind = KIND[tag];
+    items.push(item);
+  }
+  return {
+    version: 'https://jsonfeed.org/version/1.1',
+    title: "What's New in Connie",
+    home_page_url: 'https://docs.connie.one/whats-new',
+    feed_url: 'https://docs.connie.one/whats-new.json',
+    items,
+  };
+}
 
 const HEADER = `---
 title: "What's New"
@@ -80,6 +127,8 @@ async function main() {
     })
     .join('\n');
 
+  const feed = buildFeed(body);
+
   // Bulletproof MDX: escape stray "<" so a future entry can't break the build.
   body = body.replace(/</g, '&lt;');
 
@@ -100,6 +149,10 @@ async function main() {
   const out = `${HEADER}\n${body}\n${footer}`;
   await fs.writeFile(OUT, out, 'utf8');
   console.log(`[sync-whats-new] wrote ${path.relative(process.cwd(), OUT)} (${out.length} bytes) from vault changelog.`);
+
+  await fs.mkdir(path.dirname(JSON_OUT), { recursive: true });
+  await fs.writeFile(JSON_OUT, JSON.stringify(feed, null, 2) + '\n', 'utf8');
+  console.log(`[sync-whats-new] wrote ${path.relative(process.cwd(), JSON_OUT)} (${feed.items.length} items).`);
 }
 
 main().catch((e) => {
