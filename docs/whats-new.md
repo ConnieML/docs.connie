@@ -16,6 +16,12 @@ The latest Connie features and improvements — newest first. Each item links to
 
 ---
 
+## 2026-12-14 · 📚 Operating Runbooks, All in One Home
+
+**What changed:** The team's operating runbooks — configuration deploys, rollbacks, per-agent settings, blank-panel troubleshooting and email delivery checks — now live together in one place instead of being split across two sites. The rollback steps now use the same safe, reviewed deploy path as every other change.
+
+---
+
 ## 2026-12-11 · 📚 Seeing "Oops!, something went wrong" at Sign-In? Use Your ThreadConnect Address
 
 **What changed:** If a saved bookmark of the sign-in page shows "Oops!, something went wrong", nothing is wrong with your account. That saved page expires after one use. Type your organization's ThreadConnect address fresh (or use login.threadconnect.com), then replace the old bookmark. The FAQ now covers this, and the password-reset steps now point to your ThreadConnect address.
