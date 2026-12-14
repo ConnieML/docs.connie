@@ -5,6 +5,19 @@
   "feed_url": "https://docs.connie.one/whats-new.json",
   "items": [
     {
+      "id": "threadconnect:2026-12-14:operating-runbooks-all-in-one-home",
+      "title": "Operating Runbooks, All in One Home",
+      "date_published": "2026-12-14T00:00:00Z",
+      "tags": [
+        "📚"
+      ],
+      "content_text": "The team's operating runbooks — configuration deploys, rollbacks, per-agent settings, blank-panel troubleshooting and email delivery checks — now live together in one place instead of being split across two sites. The rollback steps now use the same safe, reviewed deploy path as every other change.",
+      "_changelog": {
+        "project": "threadconnect",
+        "kind": "Docs"
+      }
+    },
+    {
       "id": "threadconnect:2026-12-11:seeing-oops-something-went-wrong-at-sign-in-use-your-threadconnect-address",
       "title": "Seeing \"Oops!, something went wrong\" at Sign-In? Use Your ThreadConnect Address",
       "date_published": "2026-12-11T00:00:00Z",
