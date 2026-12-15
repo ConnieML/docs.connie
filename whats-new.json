@@ -5,6 +5,19 @@
   "feed_url": "https://docs.connie.one/whats-new.json",
   "items": [
     {
+      "id": "threadconnect:2026-12-15:the-showroom-now-shows-what-s-new-and-what-s-coming",
+      "title": "The Showroom Now Shows What's New and What's Coming",
+      "date_published": "2026-12-15T00:00:00Z",
+      "tags": [
+        "✨"
+      ],
+      "content_text": "The Showroom inside ThreadConnect now has three tabs. What's new lists every recent change, newest first. Roadmap shows what is being built now, what is planned next and what is being explored, and marks the ideas that came from staff. Try it early keeps the preview demos. Have an idea? Press \"Suggest something\" on the Roadmap tab.",
+      "_changelog": {
+        "project": "threadconnect",
+        "kind": "New"
+      }
+    },
+    {
       "id": "threadconnect:2026-12-14:operating-runbooks-all-in-one-home",
       "title": "Operating Runbooks, All in One Home",
       "date_published": "2026-12-14T00:00:00Z",
