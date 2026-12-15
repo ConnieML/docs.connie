@@ -16,6 +16,10 @@ The latest Connie features and improvements — newest first. Each item links to
 
 ---
 
+## 2026-12-15 · ✨ The Showroom Now Shows What's New and What's Coming
+
+**What changed:** The Showroom inside ThreadConnect now has three tabs. What's new lists every recent change, newest first. Roadmap shows what is being built now, what is planned next and what is being explored, and marks the ideas that came from staff. Try it early keeps the preview demos. Have an idea? Press "Suggest something" on the Roadmap tab.
+
 ## 2026-12-14 · 📚 Operating Runbooks, All in One Home
 
 **What changed:** The team's operating runbooks — configuration deploys, rollbacks, per-agent settings, blank-panel troubleshooting and email delivery checks — now live together in one place instead of being split across two sites. The rollback steps now use the same safe, reviewed deploy path as every other change.
