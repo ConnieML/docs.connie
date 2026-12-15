@@ -1,0 +1,74 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "ThreadConnect Roadmap",
+  "home_page_url": "https://connie.plus/showroom",
+  "feed_url": "https://docs.connie.one/roadmap.json",
+  "_roadmap": {
+    "updated": "2026-12-15"
+  },
+  "items": [
+    {
+      "id": "threadconnect:roadmap:notes-that-follow-a-call",
+      "title": "Notes that follow a call",
+      "content_text": "Traveling Task Notes already follow voicemails, faxes, forms and emails. Calls are next.",
+      "_roadmap": {
+        "stage": "now",
+        "asked_by_staff": false
+      }
+    },
+    {
+      "id": "threadconnect:roadmap:threadconnect-name-everywhere",
+      "title": "ThreadConnect name, everywhere",
+      "content_text": "The last screens still showing the old name are being updated.",
+      "_roadmap": {
+        "stage": "now",
+        "asked_by_staff": false
+      }
+    },
+    {
+      "id": "threadconnect:roadmap:task-twins",
+      "title": "Task Twins",
+      "content_text": "Send one task to several programs at once, linked together and counted once.",
+      "_roadmap": {
+        "stage": "next",
+        "asked_by_staff": true
+      }
+    },
+    {
+      "id": "threadconnect:roadmap:add-and-remove-staff-yourself",
+      "title": "Add and remove staff yourself",
+      "content_text": "Admins add a new hire, remove a leaver or resend an invite without a ticket.",
+      "_roadmap": {
+        "stage": "next",
+        "asked_by_staff": true
+      }
+    },
+    {
+      "id": "threadconnect:roadmap:create-a-task-for-a-coworker",
+      "title": "Create a task for a coworker",
+      "content_text": "Start a task yourself and send it to a person or a department.",
+      "_roadmap": {
+        "stage": "next",
+        "asked_by_staff": false
+      }
+    },
+    {
+      "id": "threadconnect:roadmap:duplicate-number-warning",
+      "title": "Duplicate number warning",
+      "content_text": "A heads-up when a contact's phone number is already in the directory.",
+      "_roadmap": {
+        "stage": "later",
+        "asked_by_staff": false
+      }
+    },
+    {
+      "id": "threadconnect:roadmap:my-impact",
+      "title": "My Impact",
+      "content_text": "Your own recent work in one view.",
+      "_roadmap": {
+        "stage": "later",
+        "asked_by_staff": false
+      }
+    }
+  ]
+}
