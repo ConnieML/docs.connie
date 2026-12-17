@@ -5,6 +5,19 @@
   "feed_url": "https://docs.connie.one/whats-new.json",
   "items": [
     {
+      "id": "threadconnect:2026-12-16:one-brand-kit-for-threadconnect",
+      "title": "One Brand Kit for ThreadConnect",
+      "date_published": "2026-12-16T00:00:00Z",
+      "tags": [
+        "✨"
+      ],
+      "content_text": "The ThreadConnect team now has one brand kit: the logos, colours and type on a single page, with the rules for using them on reports, decks and new pages. It keeps everything we make looking like one product.",
+      "_changelog": {
+        "project": "threadconnect",
+        "kind": "New"
+      }
+    },
+    {
       "id": "threadconnect:2026-12-15:the-showroom-now-shows-what-s-new-and-what-s-coming",
       "title": "The Showroom Now Shows What's New and What's Coming",
       "date_published": "2026-12-15T00:00:00Z",
