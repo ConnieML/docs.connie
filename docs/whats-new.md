@@ -16,6 +16,12 @@ The latest Connie features and improvements — newest first. Each item links to
 
 ---
 
+## 2026-12-16 · ✨ One Brand Kit for ThreadConnect
+
+**What changed:** The ThreadConnect team now has one brand kit: the logos, colours and type on a single page, with the rules for using them on reports, decks and new pages. It keeps everything we make looking like one product.
+
+---
+
 ## 2026-12-15 · ✨ The Showroom Now Shows What's New and What's Coming
 
 **What changed:** The Showroom inside ThreadConnect now has three tabs. What's new lists every recent change, newest first. Roadmap shows what is being built now, what is planned next and what is being explored, and marks the ideas that came from staff. Try it early keeps the preview demos. Have an idea? Press "Suggest something" on the Roadmap tab.
