@@ -5,6 +5,19 @@
   "feed_url": "https://docs.connie.one/whats-new.json",
   "items": [
     {
+      "id": "threadconnect:2026-12-19:community-access-on-one-page-for-stakeholders",
+      "title": "Community Access on One Page for Stakeholders",
+      "date_published": "2026-12-19T00:00:00Z",
+      "tags": [
+        "✨"
+      ],
+      "content_text": "Stakeholders can now follow the Community Access app in one place: where it stands, a map of every screen for each prototype, the contract documents, and the handouts shown to staff and the NSS board. It is kept up to date at every sprint close.",
+      "_changelog": {
+        "project": "threadconnect",
+        "kind": "New"
+      }
+    },
+    {
       "id": "threadconnect:2026-12-16:one-brand-kit-for-threadconnect",
       "title": "One Brand Kit for ThreadConnect",
       "date_published": "2026-12-16T00:00:00Z",
