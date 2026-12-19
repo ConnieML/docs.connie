@@ -16,6 +16,12 @@ The latest Connie features and improvements — newest first. Each item links to
 
 ---
 
+## 2026-12-19 · ✨ Community Access on One Page for Stakeholders
+
+**What changed:** Stakeholders can now follow the Community Access app in one place: where it stands, a map of every screen for each prototype, the contract documents, and the handouts shown to staff and the NSS board. It is kept up to date at every sprint close.
+
+---
+
 ## 2026-12-16 · ✨ One Brand Kit for ThreadConnect
 
 **What changed:** The ThreadConnect team now has one brand kit: the logos, colours and type on a single page, with the rules for using them on reports, decks and new pages. It keeps everything we make looking like one product.
