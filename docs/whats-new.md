@@ -16,6 +16,12 @@ The latest Connie features and improvements — newest first. Each item links to
 
 ---
 
+## 2026-12-21 · ✨ Community Access Is Live for Nevada Senior Services
+
+**What changed:** The new Community Access app now runs for Nevada Senior Services. People can ask for a call back from the web, sign up for texts by sending ENROLL, get news by text or a read-aloud call, and say yes to an event; staff book them in, and confirmations, reminders and cancel notices go out by text. The app now sends accents and curly quotes exactly as typed. It is in internal testing with staff phones before it opens to the public.
+
+---
+
 ## 2026-12-19 · ✨ Community Access on One Page for Stakeholders
 
 **What changed:** Stakeholders can now follow the Community Access app in one place: where it stands, a map of every screen for each prototype, the contract documents, and the handouts shown to staff and the NSS board. It is kept up to date at every sprint close.

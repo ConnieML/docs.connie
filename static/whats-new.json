@@ -5,6 +5,19 @@
   "feed_url": "https://docs.connie.one/whats-new.json",
   "items": [
     {
+      "id": "threadconnect:2026-12-21:community-access-is-live-for-nevada-senior-services",
+      "title": "Community Access Is Live for Nevada Senior Services",
+      "date_published": "2026-12-21T00:00:00Z",
+      "tags": [
+        "✨"
+      ],
+      "content_text": "The new Community Access app now runs for Nevada Senior Services. People can ask for a call back from the web, sign up for texts by sending ENROLL, get news by text or a read-aloud call, and say yes to an event; staff book them in, and confirmations, reminders and cancel notices go out by text. The app now sends accents and curly quotes exactly as typed. It is in internal testing with staff phones before it opens to the public.",
+      "_changelog": {
+        "project": "threadconnect",
+        "kind": "New"
+      }
+    },
+    {
       "id": "threadconnect:2026-12-19:community-access-on-one-page-for-stakeholders",
       "title": "Community Access on One Page for Stakeholders",
       "date_published": "2026-12-19T00:00:00Z",
