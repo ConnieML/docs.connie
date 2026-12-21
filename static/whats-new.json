@@ -5,6 +5,19 @@
   "feed_url": "https://docs.connie.one/whats-new.json",
   "items": [
     {
+      "id": "threadconnect:2026-12-21:staff-send-broadcasts-and-manage-events-from-threadconnect",
+      "title": "Staff Send Broadcasts and Manage Events from ThreadConnect",
+      "date_published": "2026-12-21T00:00:00Z",
+      "tags": [
+        "✨"
+      ],
+      "content_text": "Nevada Senior Services staff can now send text broadcasts and manage events from inside ThreadConnect, on the new Events and broadcasts card under Admin Tools & Data. Before anything is sent, the write screen shows exactly what people will get, how easy it is to read, and how many text parts it uses, in English or Spanish. Only staff allowed to send see the card; anyone else gets a plain message saying so. It is in internal testing with staff phones.",
+      "_changelog": {
+        "project": "threadconnect",
+        "kind": "New"
+      }
+    },
+    {
       "id": "threadconnect:2026-12-21:community-access-is-live-for-nevada-senior-services",
       "title": "Community Access Is Live for Nevada Senior Services",
       "date_published": "2026-12-21T00:00:00Z",

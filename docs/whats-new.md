@@ -16,6 +16,12 @@ The latest Connie features and improvements — newest first. Each item links to
 
 ---
 
+## 2026-12-21 · ✨ Staff Send Broadcasts and Manage Events from ThreadConnect
+
+**What changed:** Nevada Senior Services staff can now send text broadcasts and manage events from inside ThreadConnect, on the new Events and broadcasts card under Admin Tools & Data. Before anything is sent, the write screen shows exactly what people will get, how easy it is to read, and how many text parts it uses, in English or Spanish. Only staff allowed to send see the card; anyone else gets a plain message saying so. It is in internal testing with staff phones.
+
+---
+
 ## 2026-12-21 · ✨ Community Access Is Live for Nevada Senior Services
 
 **What changed:** The new Community Access app now runs for Nevada Senior Services. People can ask for a call back from the web, sign up for texts by sending ENROLL, get news by text or a read-aloud call, and say yes to an event; staff book them in, and confirmations, reminders and cancel notices go out by text. The app now sends accents and curly quotes exactly as typed. It is in internal testing with staff phones before it opens to the public.
