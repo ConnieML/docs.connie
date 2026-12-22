@@ -5,6 +5,19 @@
   "feed_url": "https://docs.connie.one/whats-new.json",
   "items": [
     {
+      "id": "threadconnect:2026-12-22:choose-a-broadcast-s-people-straight-from-your-client-list",
+      "title": "Choose a Broadcast's People Straight From Your Client List",
+      "date_published": "2026-12-22T00:00:00Z",
+      "tags": [
+        "✨"
+      ],
+      "content_text": "Staff writing a broadcast in ThreadConnect can now pick who gets it straight from their client list, instead of uploading a file. Choose by program, status and ZIP code, and before anything is sent the screen shows how many clients match, how many will get the message, how many have not signed up for texts, and how many asked to stop. Only clients who signed up get a message, exactly as with an uploaded list. Phone numbers stay on our server and never appear on the screen. Built to work with any client list system, starting with PeoplePerson. It is built and in internal testing on invented clients; it is not live yet.",
+      "_changelog": {
+        "project": "threadconnect",
+        "kind": "New"
+      }
+    },
+    {
       "id": "threadconnect:2026-12-21:staff-send-broadcasts-and-manage-events-from-threadconnect",
       "title": "Staff Send Broadcasts and Manage Events from ThreadConnect",
       "date_published": "2026-12-21T00:00:00Z",

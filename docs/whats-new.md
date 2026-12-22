@@ -16,6 +16,12 @@ The latest Connie features and improvements — newest first. Each item links to
 
 ---
 
+## 2026-12-22 · ✨ Choose a Broadcast's People Straight From Your Client List
+
+**What changed:** Staff writing a broadcast in ThreadConnect can now pick who gets it straight from their client list, instead of uploading a file. Choose by program, status and ZIP code, and before anything is sent the screen shows how many clients match, how many will get the message, how many have not signed up for texts, and how many asked to stop. Only clients who signed up get a message, exactly as with an uploaded list. Phone numbers stay on our server and never appear on the screen. Built to work with any client list system, starting with PeoplePerson. It is built and in internal testing on invented clients; it is not live yet.
+
+---
+
 ## 2026-12-21 · ✨ Staff Send Broadcasts and Manage Events from ThreadConnect
 
 **What changed:** Nevada Senior Services staff can now send text broadcasts and manage events from inside ThreadConnect, on the new Events and broadcasts card under Admin Tools & Data. Before anything is sent, the write screen shows exactly what people will get, how easy it is to read, and how many text parts it uses, in English or Spanish. Only staff allowed to send see the card; anyone else gets a plain message saying so. It is in internal testing with staff phones.
