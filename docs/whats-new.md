@@ -18,7 +18,7 @@ The latest Connie features and improvements — newest first. Each item links to
 
 ## 2026-12-22 · ✨ Choose a Broadcast's People Straight From Your Client List
 
-**What changed:** Staff writing a broadcast in ThreadConnect can now pick who gets it straight from their client list, instead of uploading a file. Choose by program, status and ZIP code, and before anything is sent the screen shows how many clients match, how many will get the message, how many have not signed up for texts, and how many asked to stop. Only clients who signed up get a message, exactly as with an uploaded list. Phone numbers stay on our server and never appear on the screen. Built to work with any client list system, starting with PeoplePerson. It is built and in internal testing on invented clients; it is not live yet.
+**What changed:** Staff writing a broadcast in ThreadConnect can now pick who gets it straight from their client list, instead of uploading a file. Choose by program, status and ZIP code, and before anything is sent the screen shows how many clients match, how many will get the message, how many have not signed up for texts, and how many asked to stop. Only clients who signed up get a message, exactly as with an uploaded list. Phone numbers stay on our server and never appear on the screen. Built to work with any client list system, starting with PeoplePerson. It is live for Nevada Senior Services in internal testing, on invented clients only.
 
 ---
 
