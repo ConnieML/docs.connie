@@ -16,6 +16,16 @@ The latest Connie features and improvements — newest first. Each item links to
 
 ---
 
+## 2026-12-23 · ✨ Put Community Access on Your Phone
+
+**What changed:** Community Access now offers to go on your phone first. After scanning the code, people see one clear choice: put the app on their phone, with steps for iPhone and Android, or continue without it for now. Once it is added, the app has its own icon and opens full screen. Help is on the same screen. It is live for Nevada Senior Services in internal testing.
+
+- **A tidier thank-you screen:** the ways to reach the office sit higher on the page, including with bigger words.
+- **Updates arrive sooner:** the app checks for the newest version when it opens.
+- **Clearer broadcast results for staff:** a text still on its way now says "On the way" instead of "Not delivered".
+
+---
+
 ## 2026-12-22 · ✨ Choose a Broadcast's People Straight From Your Client List
 
 **What changed:** Staff writing a broadcast in ThreadConnect can now pick who gets it straight from their client list, instead of uploading a file. Choose by program, status and ZIP code, and before anything is sent the screen shows how many clients match, how many will get the message, how many have not signed up for texts, and how many asked to stop. Only clients who signed up get a message, exactly as with an uploaded list. Phone numbers stay on our server and never appear on the screen. Built to work with any client list system, starting with PeoplePerson. It is live for Nevada Senior Services in internal testing, on invented clients only.

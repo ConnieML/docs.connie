@@ -5,6 +5,19 @@
   "feed_url": "https://docs.connie.one/whats-new.json",
   "items": [
     {
+      "id": "threadconnect:2026-12-23:put-community-access-on-your-phone",
+      "title": "Put Community Access on Your Phone",
+      "date_published": "2026-12-23T00:00:00Z",
+      "tags": [
+        "✨"
+      ],
+      "content_text": "Community Access now offers to go on your phone first. After scanning the code, people see one clear choice: put the app on their phone, with steps for iPhone and Android, or continue without it for now. Once it is added, the app has its own icon and opens full screen. Help is on the same screen. It is live for Nevada Senior Services in internal testing.",
+      "_changelog": {
+        "project": "threadconnect",
+        "kind": "New"
+      }
+    },
+    {
       "id": "threadconnect:2026-12-22:choose-a-broadcast-s-people-straight-from-your-client-list",
       "title": "Choose a Broadcast's People Straight From Your Client List",
       "date_published": "2026-12-22T00:00:00Z",
