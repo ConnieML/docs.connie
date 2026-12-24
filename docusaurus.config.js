@@ -98,6 +98,11 @@ const config = {
         },
         items: [
           {
+            to: "/app",
+            label: "ThreadConnect App",
+            position: "left",
+          },
+          {
             to: "/whats-new",
             label: "What's New",
             position: "left",

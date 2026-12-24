@@ -1,0 +1,8 @@
+{
+  "label": "📱 ThreadConnect App",
+  "position": 7,
+  "collapsible": true,
+  "collapsed": false,
+  "className": "sidebar-category-main",
+  "link": { "type": "doc", "id": "app/index" }
+}
