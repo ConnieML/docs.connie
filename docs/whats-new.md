@@ -16,6 +16,14 @@ The latest Connie features and improvements — newest first. Each item links to
 
 ---
 
+## 2026-12-24 · ⚡ The Lifeline Demo Website Now Says It Is a Demo
+
+**What changed:** Lifeline is our made-up nonprofit for demos and training, and its website now says so at the top of every page. A new page points anyone who needs real help to 911, 988 and other real services. Donations are switched off, and the contact and volunteer forms ask people not to enter real details.
+
+🔗 [Need real help?](https://www.lifeline.charity/need-real-help/)
+
+---
+
 ## 2026-12-23 · ✨ Put Community Access on Your Phone
 
 **What changed:** Community Access now offers to go on your phone first. After scanning the code, people see one clear choice: put the app on their phone, with steps for iPhone and Android, or continue without it for now. Once it is added, the app has its own icon and opens full screen. Help is on the same screen. It is live for Nevada Senior Services in internal testing.

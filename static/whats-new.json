@@ -5,6 +5,20 @@
   "feed_url": "https://docs.connie.one/whats-new.json",
   "items": [
     {
+      "id": "threadconnect:2026-12-24:the-lifeline-demo-website-now-says-it-is-a-demo",
+      "title": "The Lifeline Demo Website Now Says It Is a Demo",
+      "date_published": "2026-12-24T00:00:00Z",
+      "tags": [
+        "⚡"
+      ],
+      "content_text": "Lifeline is our made-up nonprofit for demos and training, and its website now says so at the top of every page. A new page points anyone who needs real help to 911, 988 and other real services. Donations are switched off, and the contact and volunteer forms ask people not to enter real details.",
+      "url": "https://www.lifeline.charity/need-real-help/",
+      "_changelog": {
+        "project": "threadconnect",
+        "kind": "Improved"
+      }
+    },
+    {
       "id": "threadconnect:2026-12-23:put-community-access-on-your-phone",
       "title": "Put Community Access on Your Phone",
       "date_published": "2026-12-23T00:00:00Z",
