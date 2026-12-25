@@ -16,6 +16,17 @@ The latest Connie features and improvements — newest first. Each item links to
 
 ---
 
+## 2026-12-25 · ✨ A Simpler Way to Get the App, and New Events and Messages Pages
+
+**What changed:** The ThreadConnect App now has one simple front page with one job: putting the app on your phone. Everything else opens from the app's icon. For staff, the Events and messages pages in ThreadConnect are new from top to bottom: create an event, invite people, and see who is coming, all in one place. It is live for Nevada Senior Services in internal testing.
+
+- **A new App section in the docs:** the app has its own home in our help site, separate from the rest of ThreadConnect, with a step-by-step staff guide.
+- **How it works:** the guide now explains when an answer to an event becomes a task for staff, and when it doesn't.
+
+🔗 [Events and messages guide](https://docs.connie.one/app/staff/events-and-messages)
+
+---
+
 ## 2026-12-24 · ⚡ The Lifeline Demo Website Now Says It Is a Demo
 
 **What changed:** Lifeline is our made-up nonprofit for demos and training, and its website now says so at the top of every page. A new page points anyone who needs real help to 911, 988 and other real services. Donations are switched off, and the contact and volunteer forms ask people not to enter real details.
