@@ -5,6 +5,20 @@
   "feed_url": "https://docs.connie.one/whats-new.json",
   "items": [
     {
+      "id": "threadconnect:2026-12-25:a-simpler-way-to-get-the-app-and-new-events-and-messages-pages",
+      "title": "A Simpler Way to Get the App, and New Events and Messages Pages",
+      "date_published": "2026-12-25T00:00:00Z",
+      "tags": [
+        "✨"
+      ],
+      "content_text": "The ThreadConnect App now has one simple front page with one job: putting the app on your phone. Everything else opens from the app's icon. For staff, the Events and messages pages in ThreadConnect are new from top to bottom: create an event, invite people, and see who is coming, all in one place. It is live for Nevada Senior Services in internal testing.",
+      "url": "https://docs.connie.one/app/staff/events-and-messages",
+      "_changelog": {
+        "project": "threadconnect",
+        "kind": "New"
+      }
+    },
+    {
       "id": "threadconnect:2026-12-24:the-lifeline-demo-website-now-says-it-is-a-demo",
       "title": "The Lifeline Demo Website Now Says It Is a Demo",
       "date_published": "2026-12-24T00:00:00Z",
