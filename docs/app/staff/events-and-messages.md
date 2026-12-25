@@ -100,6 +100,32 @@ Open the event. The **People** tab shows everyone you told, and their answer. Yo
 This writes to clients who agreed to be invited to events. It leaves out anyone who was invited or told about this date already, and anyone who asked us to stop. Clients who asked for calls get no text: press **Show who to call**.
 :::
 
+## How it works: events and tasks
+
+An event and a task are two different things.
+
+- **The event** keeps the list of who is coming. It is in ThreadConnect+, on the event's **People** tab.
+- **A task** asks a person on staff to do something. It arrives in ThreadConnect, like a call or a text.
+
+Most answers only change the list. This is what happens for each one:
+
+| What the client does | What happens to their place | Is there a task? |
+| --- | --- | --- |
+| Replies YES, and there is room | They are booked and show as **Coming** | No |
+| Replies YES, and the event is full | They go on the **Waiting list** | No |
+| Replies NO after saying YES | Their place opens, and the next person waiting gets it | No |
+| Replies YES and adds a question or a note | They are booked, or go on the waiting list | **Yes.** Read what they wrote and answer them |
+| Texts a question, with no YES or NO | Nothing changes | **Yes.** It arrives as a text |
+| Presses **I'll come** in the app | They are booked, or go on the waiting list | **Yes, every time**, even when there is nothing to decide |
+
+:::tip Got a task from the app?
+It arrives as a callback request and may not name the event. Open the event in ThreadConnect+ and look for the client on the **People** tab. If they show as **Coming**, their place is booked.
+:::
+
+:::note If staff approve each person
+You can tick **Staff approve each person** when you create an event. Then a YES doesn't book anyone until you press **Approve**. Not every one of these makes a task, so check the **People** tab for **Waiting for you**.
+:::
+
 ## Send another message about an event
 
 1. Open the event and press **Send a message**.
@@ -128,7 +154,7 @@ A sent message can't be taken back. Open the event, press **Send a message**, an
 <details>
 <summary>The date, time or place changed.</summary>
 
-Open the event, press **Edit**, then **Save changes**, then **Check and confirm**. Until you confirm, clients can't see the event. For a new date or time, we then text the people coming. For a new place we don't, so send them a message.
+Open the event, press **Edit**, then **Save changes**, then **Check and confirm**. Until you confirm, clients can't see the event. For a new date or start time, we then text the people coming. For a new place we don't, so send them a message.
 
 </details>
 
