@@ -108,9 +108,9 @@ The waiting list is always on. There is nothing to switch on or off. It starts w
 
 ### What the client sees
 
-1. In the app, a full event says so before they answer, and they can choose to go on the waiting list. If they reply YES to a message about a full event, we text them that they are on the list.
+1. In the app, a full event says so before they answer, and they can choose to go on the waiting list. After they send it, the app says: if you already have a place, you keep it; if not, you are on the waiting list. If they reply YES to a message about a full event, we text them that they are on the list.
 2. Being on the list is not a place. They shouldn't come until they hear that they have one.
-3. When they move up and get a place, they are told. We text them if we may. If we can't, you get a task: **A place opened for them. Call them and tell them they have a place.**
+3. When they move up and get a place, they are told. We text them if we may. If we can't, or the text doesn't arrive, you get a task: **A place opened for them. Call them and tell them they have a place.**
 
 ### What staff see and do
 
@@ -122,7 +122,7 @@ Open the event and press **People**. The number waiting is at the top, and each 
 | You press **Remove** beside a name | Nobody yet | Press **Book** beside the person you choose |
 | You raise the number of people who can come | Nobody yet | Press **Book** beside each person you choose |
 
-- **When you press Book,** look at the **Texts** column. If they don't get texts about this, call them.
+- **When you press Book,** look at the **Texts** column. If they don't get texts about this, call them. A task to call them may come too. If you have already called, complete it.
 - **No room yet** beside a name means there is no place to give. **Book** shows there when a place opens.
 - **Groups wait for enough places.** If two people want to come together and one place opens, it goes to the next person it is big enough for.
 - **To add someone yourself,** press **Book someone**. If the event is full, you can add them to the waiting list.
@@ -130,6 +130,14 @@ Open the event and press **People**. The number waiting is at the top, and each 
 :::note If staff approve each person
 Nobody moves up automatically at these events. You decide who gets each place.
 :::
+
+### If the call is not needed any more
+
+Sometimes the client can't come after all, or the event is cancelled or has begun. If nobody has taken the task, it leaves the queue. If you have taken it, it stays with you and says first: **They do not need this call any more**. Complete it. You don't need to call.
+
+Only **A place opened for them** tasks do this. Any other task stays, even if the client replies NO.
+
+When this first starts, you may see tasks for people who moved up earlier and were not told. Call them too.
 
 ## How it works: RSVPs and your tasks
 
@@ -146,7 +154,8 @@ A plain RSVP makes no task. You get a task only when the client needs you.
 | --- | --- | --- |
 | Sends an RSVP in the app or replies YES, and there is room | They are booked and show as **Coming** | No |
 | Does the same, and the event is full | They go on the **Waiting list** | No |
-| Replies NO to cancel | Their place opens | No |
+| Replies NO to cancel | Their place opens. If people are waiting, the next one moves up | No |
+| Moves up from the waiting list, and we can't text them | They have a place and show as **Coming** | **Yes.** Call and tell them |
 | Asks to come to an event where staff approve each person | They show as **Waiting for you**. They have no place yet | **Yes.** Say yes or no |
 | Adds a question or a note | They are booked, or go on the waiting list | **Yes.** Read it and answer them |
 | Asks for help in the app | They are booked, or go on the waiting list | **Yes.** Find out what they need |
@@ -175,19 +184,28 @@ Open the task. The **Info** tab shows the event, when it is, how many are coming
 2. No answer? Press **Retry Later**. The task goes back in the queue. You get three tries in all.
 3. When you are done, complete the task.
 
-:::tip One task, one reason
-A client may need more than one thing, but the task shows one reason. If it says **This event needs a yes from staff**, they may want a call too. Ask if they need anything else.
+:::tip Read the whole task
+A task can ask for two things. For example: **This event needs a yes from staff. They asked for a call.** Do both before you complete it.
+
+The event may have moved after the task was made. Check the date in ThreadConnect+ before you call.
 :::
 
 ### See who's coming, and who still needs staff
 
 Open the event in ThreadConnect+ and press the **People** tab. Everyone who is coming is there, with or without a task.
 
-Look for the **Needs staff** mark. It means the client asked for something and no task is in the queue. Those people are at the top of the list. You see why, how long ago they asked, and often their own words.
+Look for the **Needs staff** mark. It means the client asked for something and no task is in the queue. Those people are at the top of the list. You see why, how long ago they asked, and often their own words. If they need more than one thing, the rest is under **They also need**.
 
-- **Please reach them yourself.** Look up their number in your records. This list shows only the last four digits, or no number.
-- **A task may still arrive.** If the mark says **The request did not reach the queue**, we keep trying for about an hour. If you already helped them, just complete the task.
-- **The mark may stay after you help them.** There is no button to clear it yet. Don't press **Remove** to clear it: that gives up their place.
+- **Please reach them yourself.** Their whole phone number is there if we have it. If it says **typed in the app**, it is the number they gave with their RSVP.
+- **A task may still arrive.** Then the list says **We are still trying to send it to the queue**. If you already helped them, just complete the task.
+- **There is no button to clear the mark yet.** If you help them without a task, the mark stays. Don't press **Remove** to clear it: that gives up their place.
+
+The mark goes when:
+
+- a task reaches the queue, or someone on staff takes it
+- the client cancels, or you press **Remove**
+- you decide, if your yes or no was all they needed
+- the event begins, if the mark was only to tell them a place opened
 
 No mark? Then nothing is waiting, or the task is in the queue or with someone on staff.
 
@@ -196,6 +214,17 @@ No mark? Then nothing is waiting, or the task is in the queue or with someone on
 In the app, a client must give a first and last name to send an RSVP.
 
 By text, they don't. A YES with no name still books the place. If the number is not on your client list, the **People** tab shows **No name on record** and the last four digits. We know about this and are looking at it.
+
+### The same person twice
+
+- **They send the RSVP twice in the app,** with the same name and phone number. They have one place.
+- **They reply YES by text and also send an RSVP in the app.** The list shows them twice, and they hold two places. Press **Remove** beside the one from the app: it shows **No phone**, or a number **typed in the app**. If you are not sure it is the same person, call first.
+- **Two names with one phone number** are two people.
+
+### More people, or fewer
+
+- **More:** the client can send the RSVP again in the app with the new number. If they have a place and there is room, it changes. If staff approve each person, you get a task to call them.
+- **Fewer:** the client calls us. The app can't make a group smaller. There is no button for it on the list. Press **Remove** beside their name, then **Book**, and type the new number. Tell the client first: after **Remove**, we may text them that we can't offer a place.
 
 ### "Ok" and "yes" take a place
 
@@ -260,7 +289,7 @@ Press **Remove** beside their name. This can happen when:
 
 - They also have an invitation they never answered. A reply goes to that first, then to the newest event message.
 - They wrote more than NO, or were texting with staff. Then the reply comes to staff as a text, and the place stays.
-- They sent the RSVP in the app. A NO by text may not cancel that one.
+- They sent the RSVP in the app. A NO by text may not cancel that one. To cancel it, they call us.
 
 </details>
 
