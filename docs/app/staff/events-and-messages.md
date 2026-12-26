@@ -87,7 +87,7 @@ Press **Save as draft**. Only staff can see a draft, and nobody gets a message. 
 
 ## See who's coming
 
-Open the event. The **People** tab shows everyone you told, everyone who sent an RSVP in the app, and their answer. You don't need to call anyone to book them.
+Open the event. The **People** tab shows everyone you told, everyone who sent an RSVP in the app, and their answer. You don't need to call anyone to book them, unless staff approve each person or the client asked for a call.
 
 1. People who send an RSVP in the app, or reply YES, are booked for you while there is room. They show as **Coming**.
 2. When the event is full, the next person goes on the **Waiting list**. If someone coming replies NO, their place goes to whoever has waited longest. See [The waiting list](#the-waiting-list).
@@ -123,8 +123,8 @@ Open the event and press **People**. The number waiting is at the top, and each 
 | You raise the number of people who can come | Nobody yet | Press **Book** beside each person you choose |
 
 - **When you press Book,** look at the **Texts** column. If they don't get texts about this, call them. A task to call them may come too. If you have already called, complete it.
-- **No room yet** beside a name means there is no place to give. **Book** shows there when a place opens.
-- **Groups wait for enough places.** If two people want to come together and one place opens, it goes to the next person it is big enough for.
+- **No room yet** beside a name means there are not enough places for them. **Book** shows there when there are.
+- **Groups wait until there are enough places.** If two people want to come together and one place opens, it goes to the next person it is big enough for.
 - **To add someone yourself,** press **Book someone**. If the event is full, you can add them to the waiting list.
 
 :::note If staff approve each person
@@ -218,12 +218,12 @@ By text, they don't. A YES with no name still books the place. If the number is 
 ### The same person twice
 
 - **They send the RSVP twice in the app,** with the same name and phone number. They have one place.
-- **They reply YES by text and also send an RSVP in the app.** The list shows them twice, and they hold two places. Press **Remove** beside the one from the app: it shows **No phone**, or a number **typed in the app**. If you are not sure it is the same person, call first.
+- **They reply YES by text and also send an RSVP in the app.** The list shows them twice, and they hold two places. Call the client first. Check that it is the same person. Tell them they may get a text that says "We cannot offer a place at...", and that they still have their place. Then press **Remove** beside the one from the app: it shows **No phone**, or a number **typed in the app**.
 - **Two names with one phone number** are two people.
 
 ### More people, or fewer
 
-- **More:** the client can send the RSVP again in the app with the new number. If they have a place and there is room, it changes. If staff approve each person, you get a task to call them.
+- **More:** the client can send the RSVP again in the app with the new number. If they have a place and there is room, it changes. Someone on the waiting list keeps their old number: they call us to change it. If staff approve each person, you get a task to call them.
 - **Fewer:** the client calls us. The app can't make a group smaller. There is no button for it on the list. Press **Remove** beside their name, then **Book**, and type the new number. Tell the client first: after **Remove**, we may text them that we can't offer a place.
 
 ### "Ok" and "yes" take a place
