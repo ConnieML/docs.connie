@@ -90,7 +90,7 @@ Press **Save as draft**. Only staff can see a draft, and nobody gets a message. 
 Open the event. The **People** tab shows everyone you told, everyone who sent an RSVP in the app, and their answer. You don't need to call anyone to book them.
 
 1. People who send an RSVP in the app, or reply YES, are booked for you while there is room. They show as **Coming**.
-2. When the event is full, the next person goes on the **Waiting list**. If someone coming replies NO to a message about the event, their place goes to whoever has waited longest. If they reply NO to an invitation, the place opens, but nobody moves up by themselves.
+2. When the event is full, the next person goes on the **Waiting list**. If someone coming replies NO, their place goes to whoever has waited longest. See [The waiting list](#the-waiting-list).
 3. Someone tells you they can't come? Press **Remove** beside their name. That opens a place, and nobody moves up by themselves.
 4. To give that place to someone waiting, press **Book** beside their name.
 
@@ -100,6 +100,35 @@ Open the event. The **People** tab shows everyone you told, everyone who sent an
 This writes to clients who agreed to be invited to events. It leaves out anyone who was invited or told about this date already, and anyone who asked us to stop. Clients who asked for calls get no text: press **Show who to call**.
 
 A YES to an invitation takes a place. So does "ok".
+:::
+
+## The waiting list
+
+The waiting list is always on. There is nothing to switch on or off. It starts when an event is full. **How many people can come**, in the event's details, decides when that is.
+
+### What the client sees
+
+1. In the app, a full event says so before they answer, and they can choose to go on the waiting list. If they reply YES to a message about a full event, we text them that they are on the list.
+2. Being on the list is not a place. They shouldn't come until they hear that they have one.
+3. When they move up and get a place, they are told. We text them if we may. If we can't, you get a task: **A place opened for them. Call them and tell them they have a place.**
+
+### What staff see and do
+
+Open the event and press **People**. The number waiting is at the top, and each person waiting is marked **Waiting list**.
+
+| What happens | Who gets the place | What you do |
+| --- | --- | --- |
+| Someone coming replies NO to a message or an invitation | The person who has waited longest. It is automatic | Nothing, unless you get a task to call them |
+| You press **Remove** beside a name | Nobody yet | Press **Book** beside the person you choose |
+| You raise the number of people who can come | Nobody yet | Press **Book** beside each person you choose |
+
+- **When you press Book,** look at the **Texts** column. If they don't get texts about this, call them.
+- **No room yet** beside a name means there is no place to give. **Book** shows there when a place opens.
+- **Groups wait for enough places.** If two people want to come together and one place opens, it goes to the next person it is big enough for.
+- **To add someone yourself,** press **Book someone**. If the event is full, you can add them to the waiting list.
+
+:::note If staff approve each person
+Nobody moves up automatically at these events. You decide who gets each place.
 :::
 
 ## How it works: RSVPs and your tasks
