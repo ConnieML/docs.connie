@@ -192,7 +192,7 @@ The event may have moved after the task was made. Check the date in ThreadConnec
 
 ### See who's coming, and who still needs staff
 
-Open the event in ThreadConnect+ and press the **People** tab. Everyone who is coming is there, with or without a task.
+Open the event in ThreadConnect+ and press the **People** tab. Everyone who is coming is there, with or without a task. If someone doesn't get texts about the event, the **Phone** column shows their whole number, if we have it: **typed in the app** means they gave it with their RSVP.
 
 Look for the **Needs staff** mark. It means the client asked for something and no task is in the queue. Those people are at the top of the list. You see why, how long ago they asked, and often their own words. If they need more than one thing, the rest is under **They also need**.
 
@@ -218,7 +218,7 @@ By text, they don't. A YES with no name still books the place. If the number is 
 ### The same person twice
 
 - **They send the RSVP twice in the app,** with the same name and phone number. They have one place.
-- **They reply YES by text and also send an RSVP in the app.** The list shows them twice, and they hold two places. Call the client first. Check that it is the same person. Tell them they may get a text that says "We cannot offer a place at...", and that they still have their place. Then press **Remove** beside the one from the app: it shows **No phone**, or a number **typed in the app**.
+- **They reply YES by text and also send an RSVP in the app.** The list shows them twice, and they hold two places. Call the client first. Check that it is the same person. Tell them they may get a text that says "We cannot offer a place at...", and that they still have their place. Then press **Remove** beside the one from the app: it shows a number **typed in the app**. An older one may show **No phone**.
 - **Two names with one phone number** are two people.
 
 ### More people, or fewer
@@ -279,6 +279,8 @@ It is held, and nobody gets it until you decide. Open the event and press **See 
 <summary>We have to cancel.</summary>
 
 Open the event, press the three dots, then **Cancel event**. You see who will be told before anything happens. Then press **Cancel date**. Messages still waiting don't go out.
+
+Anyone who doesn't get texts is listed with their number, if we have it. Call them: the list is there before you cancel, and it stays on the event's page until the time the event was due to end.
 
 </details>
 
