@@ -16,6 +16,19 @@ The latest Connie features and improvements — newest first. Each item links to
 
 ---
 
+## 2026-12-28 · ⚡ Event RSVPs Without the Busywork
+
+**What changed:** In the ThreadConnect App, a plain RSVP to an event now simply saves the person's place. Staff get a task only when somebody needs them: a question, a call wanted, an approval, or a place that opened for someone we can't text. It is live for Nevada Senior Services in internal testing.
+
+- **A waiting list that moves:** when someone who was coming says no, the next person gets the place and is told.
+- **Clearer tasks:** an RSVP task says "RSVP" with the person's first and last name, the event and the date.
+- **A number to call:** when a person doesn't get texts, the event's People tab shows the phone number they typed.
+- **The guide is up to date:** the staff guide explains when an answer becomes a task, and when it doesn't.
+
+🔗 [Events and messages guide](https://docs.connie.one/app/staff/events-and-messages)
+
+---
+
 ## 2026-12-25 · ✨ A Simpler Way to Get the App, and New Events and Messages Pages
 
 **What changed:** The ThreadConnect App now has one simple front page with one job: putting the app on your phone. Everything else opens from the app's icon. For staff, the Events and messages pages in ThreadConnect are new from top to bottom: create an event, invite people, and see who is coming, all in one place. It is live for Nevada Senior Services in internal testing.

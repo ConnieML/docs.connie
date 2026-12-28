@@ -5,6 +5,20 @@
   "feed_url": "https://docs.connie.one/whats-new.json",
   "items": [
     {
+      "id": "threadconnect:2026-12-28:event-rsvps-without-the-busywork",
+      "title": "Event RSVPs Without the Busywork",
+      "date_published": "2026-12-28T00:00:00Z",
+      "tags": [
+        "⚡"
+      ],
+      "content_text": "In the ThreadConnect App, a plain RSVP to an event now simply saves the person's place. Staff get a task only when somebody needs them: a question, a call wanted, an approval, or a place that opened for someone we can't text. It is live for Nevada Senior Services in internal testing.",
+      "url": "https://docs.connie.one/app/staff/events-and-messages",
+      "_changelog": {
+        "project": "threadconnect",
+        "kind": "Improved"
+      }
+    },
+    {
       "id": "threadconnect:2026-12-25:a-simpler-way-to-get-the-app-and-new-events-and-messages-pages",
       "title": "A Simpler Way to Get the App, and New Events and Messages Pages",
       "date_published": "2026-12-25T00:00:00Z",
