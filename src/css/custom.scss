@@ -286,3 +286,30 @@ html[data-theme='dark'] {
   --ifm-link-color: #6CBFC6;
   --ifm-navbar-background-color: #00393E;
 }
+
+/* What's New: a small framed picture or gif per entry. A click opens it full size. */
+.wn-media {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 0 0 var(--ifm-leading);
+}
+.wn-media a {
+  display: block;
+  width: 280px;
+  max-width: 100%;
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: 8px;
+  overflow: hidden;
+}
+.wn-media a:hover,
+.wn-media a:focus-visible {
+  border-color: var(--ifm-color-emphasis-600);
+}
+.wn-media img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  object-position: top left;
+}
