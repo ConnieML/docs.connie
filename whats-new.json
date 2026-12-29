@@ -15,8 +15,19 @@
       "url": "https://docs.connie.one/end-users/staff-agents/light-and-dark",
       "_changelog": {
         "project": "threadconnect",
-        "kind": "New"
-      }
+        "kind": "New",
+        "media": [
+          {
+            "url": "https://docs.connie.one/img/whats-new/light-and-dark.gif",
+            "alt": "Switching ThreadConnect between Light and Dark with the button in the top bar"
+          },
+          {
+            "url": "https://docs.connie.one/img/whats-new/admin-page.png",
+            "alt": "The new Admin page: a greeting, office hours, the next closure, who is signed in, and announcements"
+          }
+        ]
+      },
+      "image": "https://docs.connie.one/img/whats-new/light-and-dark.gif"
     },
     {
       "id": "threadconnect:2026-12-28:event-rsvps-without-the-busywork",
@@ -287,8 +298,15 @@
       "url": "https://docs.connie.one/end-users/staff-agents/task-sender",
       "_changelog": {
         "project": "threadconnect",
-        "kind": "New"
-      }
+        "kind": "New",
+        "media": [
+          {
+            "url": "https://docs.connie.one/img/whats-new/connie-task-sender.png",
+            "alt": "The Send button at the top of a task in Connie, opened to show the Transfer choice"
+          }
+        ]
+      },
+      "image": "https://docs.connie.one/img/whats-new/connie-task-sender.png"
     },
     {
       "id": "threadconnect:2026-09-07:callers-reliably-offered-voicemail-and-callback-while-on-hold",
@@ -315,8 +333,15 @@
       "url": "https://docs.connie.one/end-users/staff-agents/handling-tasks/handling-calls/send-to-voicemail",
       "_changelog": {
         "project": "threadconnect",
-        "kind": "New"
-      }
+        "kind": "New",
+        "media": [
+          {
+            "url": "https://docs.connie.one/img/whats-new/agent-send-to-voicemail.png",
+            "alt": "A ringing call in Connie showing the new Send to Voicemail button beside the green answer and red decline buttons"
+          }
+        ]
+      },
+      "image": "https://docs.connie.one/img/whats-new/agent-send-to-voicemail.png"
     },
     {
       "id": "threadconnect:2026-07-10:out-of-network-task-hand-offs",
@@ -329,8 +354,15 @@
       "url": "https://docs.connie.one/end-users/staff-agents/handing-off-tasks",
       "_changelog": {
         "project": "threadconnect",
-        "kind": "New"
-      }
+        "kind": "New",
+        "media": [
+          {
+            "url": "https://docs.connie.one/img/whats-new/out-of-network-task-handoffs.png",
+            "alt": "Connie task header — the new Out-of-Network Task Hand Off button, alongside the in-network Transfer and the Parking Lot"
+          }
+        ]
+      },
+      "image": "https://docs.connie.one/img/whats-new/out-of-network-task-handoffs.png"
     },
     {
       "id": "threadconnect:2026-06-29:connie-contacts",
@@ -355,8 +387,15 @@
       "content_text": "A self-serve, PIN-gated Demo Task Launcher that fires real practice tasks — voicemail, email, fax, and voice — into a Connie training desk. Pair it to your phone with a quick QR scan and run a hands-on demo or agent-training session in seconds.",
       "_changelog": {
         "project": "threadconnect",
-        "kind": "New"
-      }
+        "kind": "New",
+        "media": [
+          {
+            "url": "https://docs.connie.one/img/whats-new/connie-demo-task-launcher.gif",
+            "alt": "The Demo Task Launcher firing live practice tasks into a Connie agent desktop"
+          }
+        ]
+      },
+      "image": "https://docs.connie.one/img/whats-new/connie-demo-task-launcher.gif"
     },
     {
       "id": "threadconnect:2026-06-22:connie-task-alerts",
