@@ -8,9 +8,10 @@
  *
  * ALLOWLIST, not a filter: an item is published only when it sits under a
  * "## Now", "## Next" or "## Later" heading AND carries the exact line
- * "**Visibility:** public". From a published item only three things leave the
- * vault: its "### " title, its single "**What it is:**" line, and whether it has
- * "**Asked for by staff:** yes". Every other line stays internal.
+ * "**Visibility:** public". From a published item only four things leave the
+ * vault: its "### " title, its single "**What it is:**" line, whether it has
+ * "**Asked for by staff:** yes", and up to three "**Picture:** ![words](address)"
+ * lines whose file is on docs.connie.one under /img/. Every other line stays internal.
  *
  * Runs on `npm run build` (prebuild hook) and on demand via `npm run sync-roadmap`.
  *
@@ -27,6 +28,9 @@ import { fileURLToPath, pathToFileURL } from 'url';
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 
 const STAGES = { now: 'now', next: 'next', later: 'later' };
+const MAX_MEDIA = 3;
+const PICTURE_LINE =
+  /^\*\*Picture:\*\*\s*!\[([^\]]*)\]\((https:\/\/docs\.connie\.one\/img\/[\w./-]+\.(?:png|jpe?g|gif|webp))\)\s*$/;
 const PUBLIC_LINE = '**Visibility:** public';
 
 // Plain text: drop markdown emphasis, code ticks and link syntax.
@@ -75,7 +79,7 @@ export function buildRoadmapFeed(raw) {
     const h3 = line.match(/^### (.+?)\s*$/);
     if (h3) {
       close();
-      item = { stage, title: plain(h3[1]), text: '', asked: false, isPublic: false };
+      item = { stage, title: plain(h3[1]), text: '', asked: false, isPublic: false, media: [] };
       continue;
     }
     if (beforeFirstSection) {
@@ -91,6 +95,11 @@ export function buildRoadmapFeed(raw) {
     const what = line.match(/^\*\*What it is:\*\*\s*(.+?)\s*$/);
     if (what && !item.text) {
       item.text = plain(what[1]);
+      continue;
+    }
+    const pic = line.match(PICTURE_LINE);
+    if (pic) {
+      if (item.media.length < MAX_MEDIA) item.media.push({ url: pic[2], alt: plain(pic[1]) });
       continue;
     }
     if (/^\*\*Asked for by staff:\*\*\s*yes\s*$/.test(line)) item.asked = true;
@@ -111,7 +120,8 @@ export function buildRoadmapFeed(raw) {
       id,
       title: d.title,
       content_text: d.text,
-      _roadmap: { stage: d.stage, asked_by_staff: d.asked },
+      ...(d.media.length ? { image: d.media[0].url } : {}),
+      _roadmap: { stage: d.stage, asked_by_staff: d.asked, ...(d.media.length ? { media: d.media } : {}) },
     });
   }
 

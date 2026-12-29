@@ -43,6 +43,50 @@ const slug = (t) =>
     .replace(/[^a-z0-9]+/g, '-')
     .replace(/^-+|-+$/g, '');
 
+// Pictures and gifs. Only files hosted on docs.connie.one under /img/ are shown, and at most MAX_MEDIA per entry.
+const MAX_MEDIA = 3;
+const MEDIA_LINE = /^!\[([^\]]*)\]\((https:\/\/docs\.connie\.one\/img\/[\w./-]+\.(?:png|jpe?g|gif|webp))\)\s*$/;
+const mediaOf = (block) =>
+  block
+    .split('\n')
+    .map((l) => l.trim().match(MEDIA_LINE))
+    .filter(Boolean)
+    .slice(0, MAX_MEDIA)
+    .map(([, alt, url]) => ({ url, alt: plain(alt) }));
+
+// On the page, pictures that follow each other become one row of small framed thumbnails. A click opens the full size.
+function thumbnails(body) {
+  const out = [];
+  let row = [];
+  let blanks = 0;
+  const close = () => {
+    if (row.length) {
+      const cells = row.slice(0, MAX_MEDIA).map(({ url, alt }) => {
+        const a = JSON.stringify(alt);
+        const u = JSON.stringify(url);
+        return `<a href=${u} target="_blank" rel="noopener noreferrer"><img src=${u} alt={${a}} title="Click to see it full size" loading="lazy" /></a>`;
+      });
+      out.push(`<div className="wn-media">${cells.join('')}</div>`);
+      for (let i = 0; i < blanks; i++) out.push('');
+    }
+    row = [];
+    blanks = 0;
+  };
+  for (const line of body.split('\n')) {
+    const m = line.trim().match(MEDIA_LINE);
+    if (m) {
+      row.push({ alt: plain(m[1]), url: m[2] });
+      blanks = 0;
+    } else if (row.length && !line.trim()) blanks += 1;
+    else {
+      close();
+      out.push(line);
+    }
+  }
+  close();
+  return out.join('\n');
+}
+
 // JSON Feed 1.1 built from the SAME filtered body that feeds the page.
 function buildFeed(body) {
   const seen = new Map();
@@ -62,6 +106,11 @@ function buildFeed(body) {
     if (link) item.url = link[1];
     item._changelog = { project: 'threadconnect' };
     if (KIND[tag]) item._changelog.kind = KIND[tag];
+    const media = mediaOf(block);
+    if (media.length) {
+      item.image = media[0].url;
+      item._changelog.media = media;
+    }
     items.push(item);
   }
   return {
@@ -130,7 +179,7 @@ async function main() {
   const feed = buildFeed(body);
 
   // Bulletproof MDX: escape stray "<" so a future entry can't break the build.
-  body = body.replace(/</g, '&lt;');
+  body = thumbnails(body.replace(/</g, '&lt;'));
 
   // Tidy: collapse blank runs, drop leading + trailing orphan separators.
   body = body

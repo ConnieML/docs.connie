@@ -24,7 +24,7 @@ The latest Connie features and improvements — newest first. Each item links to
 - **Easier to read:** notices at the top of the screen and the selected task are clearer in both Light and Dark.
 - **The Admin page at a glance:** is the office open, when is the next closure, who is signed in, and announcements.
 
-![The same ThreadConnect screen in Light and in Dark](https://docs.connie.one/img/whats-new/light-and-dark.png)
+<div className="wn-media"><a href="https://docs.connie.one/img/whats-new/light-and-dark.gif" target="_blank" rel="noopener noreferrer"><img src="https://docs.connie.one/img/whats-new/light-and-dark.gif" alt={"Switching ThreadConnect between Light and Dark with the button in the top bar"} title="Click to see it full size" loading="lazy" /></a><a href="https://docs.connie.one/img/whats-new/admin-page.png" target="_blank" rel="noopener noreferrer"><img src="https://docs.connie.one/img/whats-new/admin-page.png" alt={"The new Admin page: a greeting, office hours, the next closure, who is signed in, and announcements"} title="Click to see it full size" loading="lazy" /></a></div>
 
 🔗 [Light and Dark guide](https://docs.connie.one/end-users/staff-agents/light-and-dark)
 
@@ -180,7 +180,7 @@ The latest Connie features and improvements — newest first. Each item links to
 
 **What changed:** Every task now has one **Send** button with up to three choices: **Transfer** to a coworker or department in Connie (Connie keeps track), **Hand off** by email to a coworker who doesn't use Connie, or **Refer out** by email to another organization. Connie shows only the choices that fit the task, warns before you transfer to a closed department, and brings any reply back in as a new task.
 
-![The Send button at the top of a task in Connie, opened to show the Transfer choice](https://docs.connie.one/img/whats-new/connie-task-sender.png)
+<div className="wn-media"><a href="https://docs.connie.one/img/whats-new/connie-task-sender.png" target="_blank" rel="noopener noreferrer"><img src="https://docs.connie.one/img/whats-new/connie-task-sender.png" alt={"The Send button at the top of a task in Connie, opened to show the Transfer choice"} title="Click to see it full size" loading="lazy" /></a></div>
 
 🔗 [Connie Task Sender](https://docs.connie.one/end-users/staff-agents/task-sender)
 
@@ -198,7 +198,7 @@ The latest Connie features and improvements — newest first. Each item links to
 
 **What changed:** When a call is ringing and nobody can take it, an agent can now send that caller **straight to voicemail** from the task card — instead of leaving them holding. The message comes back to the queue like any other voicemail, with the caller's details attached. It ends the call for the whole team, so Connie asks for confirmation first.
 
-![A ringing call in Connie showing the new Send to Voicemail button beside the green answer and red decline buttons](https://docs.connie.one/img/whats-new/agent-send-to-voicemail.png)
+<div className="wn-media"><a href="https://docs.connie.one/img/whats-new/agent-send-to-voicemail.png" target="_blank" rel="noopener noreferrer"><img src="https://docs.connie.one/img/whats-new/agent-send-to-voicemail.png" alt={"A ringing call in Connie showing the new Send to Voicemail button beside the green answer and red decline buttons"} title="Click to see it full size" loading="lazy" /></a></div>
 
 🔗 [Sending a Caller to Voicemail](https://docs.connie.one/end-users/staff-agents/handling-tasks/handling-calls/send-to-voicemail) · [Turning it on (administrators)](https://docs.connie.one/end-users/administrators/channels/voice/voicemail/agent-send-to-voicemail)
 
@@ -208,7 +208,7 @@ The latest Connie features and improvements — newest first. Each item links to
 
 **What changed:** Agents can now **hand off** a voicemail, fax, or form task to an **outside partner organization** — Connie emails them the recording + transcript (or the PDF) as a referral. (Async tasks can also be **transferred in-network** to another Connie queue.)
 
-![Connie task header — the new Out-of-Network Task Hand Off button, alongside the in-network Transfer and the Parking Lot](https://docs.connie.one/img/whats-new/out-of-network-task-handoffs.png)
+<div className="wn-media"><a href="https://docs.connie.one/img/whats-new/out-of-network-task-handoffs.png" target="_blank" rel="noopener noreferrer"><img src="https://docs.connie.one/img/whats-new/out-of-network-task-handoffs.png" alt={"Connie task header — the new Out-of-Network Task Hand Off button, alongside the in-network Transfer and the Parking Lot"} title="Click to see it full size" loading="lazy" /></a></div>
 
 🔗 [Handing Off Tasks](https://docs.connie.one/end-users/staff-agents/handing-off-tasks)
 
@@ -226,7 +226,7 @@ The latest Connie features and improvements — newest first. Each item links to
 
 **What changed:** A self-serve, PIN-gated **Demo Task Launcher** that fires real practice tasks — **voicemail, email, fax, and voice** — into a Connie training desk. Pair it to your phone with a quick QR scan and run a hands-on demo or agent-training session in seconds.
 
-![The Demo Task Launcher firing live practice tasks into a Connie agent desktop](https://docs.connie.one/img/whats-new/connie-demo-task-launcher.gif)
+<div className="wn-media"><a href="https://docs.connie.one/img/whats-new/connie-demo-task-launcher.gif" target="_blank" rel="noopener noreferrer"><img src="https://docs.connie.one/img/whats-new/connie-demo-task-launcher.gif" alt={"The Demo Task Launcher firing live practice tasks into a Connie agent desktop"} title="Click to see it full size" loading="lazy" /></a></div>
 
 ---
 

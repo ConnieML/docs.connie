@@ -83,3 +83,15 @@ test('a source that is not a roadmap is a no-op (null)', () => {
 test('same source gives the same bytes', () => {
   assert.strictEqual(JSON.stringify(buildRoadmapFeed(SRC)), JSON.stringify(buildRoadmapFeed(SRC)));
 });
+
+test('pictures: only from a public item, only files on docs.connie.one/img, three at most', () => {
+  const pic = (u) => `**Picture:** ![Words](${u})\n`;
+  const ok = 'https://docs.connie.one/img/roadmap/a.gif';
+  const feed = buildRoadmapFeed(
+    `## Now\n\n### One\n**What it is:** x\n**Visibility:** public\n${pic('https://evil.test/img/a.gif')}${pic('./a.png')}${pic(ok).repeat(4)}\n### LEAK\n${pic(ok)}\n### Two\n**Visibility:** public\n`,
+  );
+  assert.deepEqual(feed.items.map((i) => i.title), ['One', 'Two']);
+  assert.equal(feed.items[0].image, ok);
+  assert.deepEqual(feed.items[0]._roadmap.media, Array(3).fill({ url: ok, alt: 'Words' }));
+  assert.ok(!('image' in feed.items[1]) && !('media' in feed.items[1]._roadmap));
+});
