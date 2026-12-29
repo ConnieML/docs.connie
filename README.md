@@ -6,7 +6,7 @@
 
 This website is built using [Docusaurus 2](https://docusaurus.io/) and serves as the comprehensive documentation for the Connie platform, organized by user type and communication channels.
 
-**Live Site**: https://docs.connie.one/
+**Live Site**: https://docs.threadconnect.com/
 
 ---
 
@@ -56,7 +56,7 @@ The site will be available at `http://localhost:3010`
 
 ### Deploy to Production
 
-Changes pushed to the `main` branch automatically deploy to https://docs.connie.one/ via GitHub Actions.
+Changes pushed to the `main` branch automatically deploy to https://docs.threadconnect.com/ via GitHub Actions.
 
 ---
 
@@ -246,7 +246,7 @@ Once GitHub Pages is configured:
 
 - **Trigger**: Push to `main` branch
 - **Platform**: GitHub Pages via `gh-pages` branch
-- **URL**: https://docs.connie.one/
+- **URL**: https://docs.threadconnect.com/
 - **Build time**: ~2-3 minutes
 
 ```bash
@@ -269,7 +269,7 @@ npm run build
 git push origin main
 
 # Verify deployment succeeded (after 2-3 minutes)
-curl -I https://docs.connie.one/
+curl -I https://docs.threadconnect.com/
 # Should return: HTTP/2 200
 ```
 

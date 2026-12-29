@@ -10,7 +10,8 @@ const config = {
   favicon: "img/logos/threadconnect-icon.svg",
 
   // Set the production url of your site here
-  url: "https://docs.connie.one",
+  // docs.connie.one stays on as the second address (front-door/README.md)
+  url: "https://docs.threadconnect.com",
   // Set the /<baseUrl>/ pathname under which your site is served
   // For custom domains, this is usually just '/'
   baseUrl: "/",

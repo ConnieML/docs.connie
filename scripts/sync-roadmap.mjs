@@ -30,7 +30,7 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const STAGES = { now: 'now', next: 'next', later: 'later' };
 const MAX_MEDIA = 3;
 const PICTURE_LINE =
-  /^\*\*Picture:\*\*\s*!\[([^\]]*)\]\((https:\/\/docs\.connie\.one\/img\/[\w./-]+\.(?:png|jpe?g|gif|webp))\)\s*$/;
+  /^\*\*Picture:\*\*\s*!\[([^\]]*)\]\((https:\/\/docs\.(?:connie\.one|threadconnect\.com)\/img\/[\w./-]+\.(?:png|jpe?g|gif|webp))\)\s*$/;
 const PUBLIC_LINE = '**Visibility:** public';
 
 // Plain text: drop markdown emphasis, code ticks and link syntax.
@@ -99,7 +99,7 @@ export function buildRoadmapFeed(raw) {
     }
     const pic = line.match(PICTURE_LINE);
     if (pic) {
-      if (item.media.length < MAX_MEDIA) item.media.push({ url: pic[2], alt: plain(pic[1]) });
+      if (item.media.length < MAX_MEDIA) item.media.push({ url: pic[2].replace('https://docs.threadconnect.com/', 'https://docs.connie.one/'), alt: plain(pic[1]) });
       continue;
     }
     if (/^\*\*Asked for by staff:\*\*\s*yes\s*$/.test(line)) item.asked = true;

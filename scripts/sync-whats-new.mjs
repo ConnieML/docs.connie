@@ -43,9 +43,9 @@ const slug = (t) =>
     .replace(/[^a-z0-9]+/g, '-')
     .replace(/^-+|-+$/g, '');
 
-// Pictures and gifs. Only files hosted on docs.connie.one under /img/ are shown, and at most MAX_MEDIA per entry.
+// Pictures and gifs. Only files hosted on our help site (either address) under /img/ are shown, and at most MAX_MEDIA per entry.
 const MAX_MEDIA = 3;
-const MEDIA_LINE = /^!\[([^\]]*)\]\((https:\/\/docs\.connie\.one\/img\/[\w./-]+\.(?:png|jpe?g|gif|webp))\)\s*$/;
+const MEDIA_LINE = /^!\[([^\]]*)\]\((https:\/\/docs\.(?:connie\.one|threadconnect\.com)\/img\/[\w./-]+\.(?:png|jpe?g|gif|webp))\)\s*$/;
 const mediaOf = (block) =>
   block
     .split('\n')
@@ -53,6 +53,11 @@ const mediaOf = (block) =>
     .filter(Boolean)
     .slice(0, MAX_MEDIA)
     .map(([, alt, url]) => ({ url, alt: plain(alt) }));
+
+// The help site has two addresses. The FEED keeps docs.connie.one until every ThreadConnect+ in use trusts the new one;
+// the PAGE uses docs.threadconnect.com. An entry in the vault may be written with either.
+const OLD_SITE = /https:\/\/docs\.connie\.one(?=[/)\s"]|$)/g;
+const NEW_SITE = /https:\/\/docs\.threadconnect\.com(?=[/)\s"]|$)/g;
 
 // On the page, pictures that follow each other become one row of small framed thumbnails. A click opens the full size.
 function thumbnails(body) {
@@ -115,7 +120,7 @@ function buildFeed(body) {
   }
   return {
     version: 'https://jsonfeed.org/version/1.1',
-    title: "What's New in Connie",
+    title: "What's New in ThreadConnect",
     home_page_url: 'https://docs.connie.one/whats-new',
     feed_url: 'https://docs.connie.one/whats-new.json',
     items,
@@ -126,7 +131,7 @@ const HEADER = `---
 title: "What's New"
 sidebar_label: "What's New"
 sidebar_position: 1
-description: "The latest Connie features and improvements — what changed, and where to learn more."
+description: "The latest ThreadConnect features and improvements — what changed, and where to learn more."
 hide_table_of_contents: true
 ---
 
@@ -134,9 +139,9 @@ hide_table_of_contents: true
     Source of truth: connie-vault/Changelog.md (internal).
     Regenerate locally: npm run sync-whats-new  (also runs on npm run build). */}
 
-# 🎉 What's New in Connie
+# 🎉 What's New in ThreadConnect
 
-The latest Connie features and improvements — newest first. Each item links to the full guide in these docs.
+The latest ThreadConnect features and improvements — newest first. Each item links to the full guide in these docs.
 
 ---
 `;
@@ -176,7 +181,8 @@ async function main() {
     })
     .join('\n');
 
-  const feed = buildFeed(body);
+  const feed = buildFeed(body.replace(NEW_SITE, 'https://docs.connie.one'));
+  body = body.replace(OLD_SITE, 'https://docs.threadconnect.com');
 
   // Bulletproof MDX: escape stray "<" so a future entry can't break the build.
   body = thumbnails(body.replace(/</g, '&lt;'));

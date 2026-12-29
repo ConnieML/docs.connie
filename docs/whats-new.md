@@ -2,7 +2,7 @@
 title: "What's New"
 sidebar_label: "What's New"
 sidebar_position: 1
-description: "The latest Connie features and improvements — what changed, and where to learn more."
+description: "The latest ThreadConnect features and improvements — what changed, and where to learn more."
 hide_table_of_contents: true
 ---
 
@@ -10,9 +10,9 @@ hide_table_of_contents: true
     Source of truth: connie-vault/Changelog.md (internal).
     Regenerate locally: npm run sync-whats-new  (also runs on npm run build). */}
 
-# 🎉 What's New in Connie
+# 🎉 What's New in ThreadConnect
 
-The latest Connie features and improvements — newest first. Each item links to the full guide in these docs.
+The latest ThreadConnect features and improvements — newest first. Each item links to the full guide in these docs.
 
 ---
 
@@ -24,9 +24,9 @@ The latest Connie features and improvements — newest first. Each item links to
 - **Easier to read:** notices at the top of the screen and the selected task are clearer in both Light and Dark.
 - **The Admin page at a glance:** is the office open, when is the next closure, who is signed in, and announcements.
 
-<div className="wn-media"><a href="https://docs.connie.one/img/whats-new/light-and-dark.gif" target="_blank" rel="noopener noreferrer"><img src="https://docs.connie.one/img/whats-new/light-and-dark.gif" alt={"Switching ThreadConnect between Light and Dark with the button in the top bar"} title="Click to see it full size" loading="lazy" /></a><a href="https://docs.connie.one/img/whats-new/admin-page.png" target="_blank" rel="noopener noreferrer"><img src="https://docs.connie.one/img/whats-new/admin-page.png" alt={"The new Admin page: a greeting, office hours, the next closure, who is signed in, and announcements"} title="Click to see it full size" loading="lazy" /></a></div>
+<div className="wn-media"><a href="https://docs.threadconnect.com/img/whats-new/light-and-dark.gif" target="_blank" rel="noopener noreferrer"><img src="https://docs.threadconnect.com/img/whats-new/light-and-dark.gif" alt={"Switching ThreadConnect between Light and Dark with the button in the top bar"} title="Click to see it full size" loading="lazy" /></a><a href="https://docs.threadconnect.com/img/whats-new/admin-page.png" target="_blank" rel="noopener noreferrer"><img src="https://docs.threadconnect.com/img/whats-new/admin-page.png" alt={"The new Admin page: a greeting, office hours, the next closure, who is signed in, and announcements"} title="Click to see it full size" loading="lazy" /></a></div>
 
-🔗 [Light and Dark guide](https://docs.connie.one/end-users/staff-agents/light-and-dark)
+🔗 [Light and Dark guide](https://docs.threadconnect.com/end-users/staff-agents/light-and-dark)
 
 ---
 
@@ -39,7 +39,7 @@ The latest Connie features and improvements — newest first. Each item links to
 - **A number to call:** when a person doesn't get texts, the event's People tab shows the phone number they typed.
 - **The guide is up to date:** the staff guide explains when an answer becomes a task, and when it doesn't.
 
-🔗 [Events and messages guide](https://docs.connie.one/app/staff/events-and-messages)
+🔗 [Events and messages guide](https://docs.threadconnect.com/app/staff/events-and-messages)
 
 ---
 
@@ -50,7 +50,7 @@ The latest Connie features and improvements — newest first. Each item links to
 - **A new App section in the docs:** the app has its own home in our help site, separate from the rest of ThreadConnect, with a step-by-step staff guide.
 - **How it works:** the guide now explains when an answer to an event becomes a task for staff, and when it doesn't.
 
-🔗 [Events and messages guide](https://docs.connie.one/app/staff/events-and-messages)
+🔗 [Events and messages guide](https://docs.threadconnect.com/app/staff/events-and-messages)
 
 ---
 
@@ -116,7 +116,7 @@ The latest Connie features and improvements — newest first. Each item links to
 
 **What changed:** If a saved bookmark of the sign-in page shows "Oops!, something went wrong", nothing is wrong with your account. That saved page expires after one use. Type your organization's ThreadConnect address fresh (or use login.threadconnect.com), then replace the old bookmark. The FAQ now covers this, and the password-reset steps now point to your ThreadConnect address.
 
-🔗 [Sign-in error: "Oops!, something went wrong"](https://docs.connie.one/end-users/staff-agents/faq#oops-something-went-wrong)
+🔗 [Sign-in error: "Oops!, something went wrong"](https://docs.threadconnect.com/end-users/staff-agents/faq#oops-something-went-wrong)
 
 ---
 
@@ -124,7 +124,7 @@ The latest Connie features and improvements — newest first. Each item links to
 
 **What changed:** When you hand off or refer out a voicemail, fax, web form or email, you can now type a short note (up to 250 characters) for the person you are sending it to. It appears at the top of their email under "Note from" and your name, and if your login has an address at your organization, their reply comes straight back to you. The note is also added to your Notes tab for wrap-up.
 
-🔗 [Add a note for the person](https://docs.connie.one/end-users/staff-agents/task-sender#add-a-note-for-the-person)
+🔗 [Add a note for the person](https://docs.threadconnect.com/end-users/staff-agents/task-sender#add-a-note-for-the-person)
 
 ---
 
@@ -132,7 +132,7 @@ The latest Connie features and improvements — newest first. Each item links to
 
 **What changed:** When a voicemail, fax, web form or email is transferred to a coworker or a department, the notes written on it now go with it. The person who picks it up sees a **Previous Notes** box at the top of the task showing who wrote each note and when, and adds their own note the usual way. Notes are typed where they always were, nothing is sent to the caller, and reports are unchanged. Live phone calls come in a later update.
 
-🔗 [Notes travel with the task](https://docs.connie.one/end-users/staff-agents/task-sender#notes-travel-with-the-task)
+🔗 [Notes travel with the task](https://docs.threadconnect.com/end-users/staff-agents/task-sender#notes-travel-with-the-task)
 
 ---
 
@@ -140,7 +140,7 @@ The latest Connie features and improvements — newest first. Each item links to
 
 **What changed:** The Parking Lot can now show each person only their own department's parked items, plus anything they parked themselves, with a line telling them how many items from other departments are not shown. Administrators still see everything, and a parked item still comes back the normal way when the customer replies. Staff notes on a finished task can now be 250 characters instead of 100.
 
-🔗 [Parking a Task](https://docs.connie.one/end-users/staff-agents/parking-tasks#department-view)
+🔗 [Parking a Task](https://docs.threadconnect.com/end-users/staff-agents/parking-tasks#department-view)
 
 ---
 
@@ -148,7 +148,7 @@ The latest Connie features and improvements — newest first. Each item links to
 
 **What changed:** After a call was transferred and came back to the same staff member, ThreadConnect could keep showing the previous caller's profile on the next task until the page was reloaded. Each task now shows only its own caller's profile. Caller profiles also now load only for staff signed in to ThreadConnect.
 
-🔗 [Getting Started for Staff Agents](https://docs.connie.one/end-users/staff-agents/getting-started)
+🔗 [Getting Started for Staff Agents](https://docs.threadconnect.com/end-users/staff-agents/getting-started)
 
 ---
 
@@ -156,7 +156,7 @@ The latest Connie features and improvements — newest first. Each item links to
 
 **What changed:** ThreadConnect moved from an older Twilio Flex UI version, which no longer receives fixes or security updates from Twilio, to Flex UI 2.18.1, the newest supported version. Calls, texts, callbacks, CRM profiles and every ThreadConnect feature work as before. The "end of life" warning some staff saw when signing in goes away as each organization's account is updated.
 
-🔗 [Getting Started for Staff Agents](https://docs.connie.one/end-users/staff-agents/getting-started)
+🔗 [Getting Started for Staff Agents](https://docs.threadconnect.com/end-users/staff-agents/getting-started)
 
 ---
 
@@ -164,7 +164,7 @@ The latest Connie features and improvements — newest first. Each item links to
 
 **What changed:** The Playback Machine is back, now live for partner organizations. Staff can play a voicemail or open a fax or a signed web form from the last 30 days, all in one list, newest first, with the new forms feed alongside voicemails and faxes. It now shows data only to staff who are signed in to ThreadConnect for their own organization, so there is no public link to it.
 
-🔗 [Finding Past Voicemails, Faxes and Forms](https://docs.connie.one/end-users/staff-agents/playback-machine)
+🔗 [Finding Past Voicemails, Faxes and Forms](https://docs.threadconnect.com/end-users/staff-agents/playback-machine)
 
 ---
 
@@ -172,7 +172,7 @@ The latest Connie features and improvements — newest first. Each item links to
 
 **What changed:** A program can now set a maximum hold time. When a caller reaches it, Connie asks them to leave a message, and the voicemail arrives in that program's queue with the recording, transcript and email as usual. Every program also gets a safety net: a caller whose place in the queue ends while they are still holding is now sent to voicemail instead of being left on hold music no one can answer.
 
-🔗 [Hold Time Limit](https://docs.connie.one/end-users/administrators/channels/voice/voicemail/hold-time-limit) · [How Long a Task Stays in Your Queue](https://docs.connie.one/end-users/staff-agents/handling-tasks/how-long-tasks-last)
+🔗 [Hold Time Limit](https://docs.threadconnect.com/end-users/administrators/channels/voice/voicemail/hold-time-limit) · [How Long a Task Stays in Your Queue](https://docs.threadconnect.com/end-users/staff-agents/handling-tasks/how-long-tasks-last)
 
 ---
 
@@ -180,9 +180,9 @@ The latest Connie features and improvements — newest first. Each item links to
 
 **What changed:** Every task now has one **Send** button with up to three choices: **Transfer** to a coworker or department in Connie (Connie keeps track), **Hand off** by email to a coworker who doesn't use Connie, or **Refer out** by email to another organization. Connie shows only the choices that fit the task, warns before you transfer to a closed department, and brings any reply back in as a new task.
 
-<div className="wn-media"><a href="https://docs.connie.one/img/whats-new/connie-task-sender.png" target="_blank" rel="noopener noreferrer"><img src="https://docs.connie.one/img/whats-new/connie-task-sender.png" alt={"The Send button at the top of a task in Connie, opened to show the Transfer choice"} title="Click to see it full size" loading="lazy" /></a></div>
+<div className="wn-media"><a href="https://docs.threadconnect.com/img/whats-new/connie-task-sender.png" target="_blank" rel="noopener noreferrer"><img src="https://docs.threadconnect.com/img/whats-new/connie-task-sender.png" alt={"The Send button at the top of a task in Connie, opened to show the Transfer choice"} title="Click to see it full size" loading="lazy" /></a></div>
 
-🔗 [Connie Task Sender](https://docs.connie.one/end-users/staff-agents/task-sender)
+🔗 [Connie Task Sender](https://docs.threadconnect.com/end-users/staff-agents/task-sender)
 
 ---
 
@@ -190,7 +190,7 @@ The latest Connie features and improvements — newest first. Each item links to
 
 **What changed:** A caller waiting on hold could be told the option to leave a voicemail or request a callback was **"not available at this time"** — and then, a moment later, be offered it anyway. Choosing it at that point could end the call. Callers are now offered the option consistently, and it works when they take it.
 
-🔗 [Voice Experience Options](https://docs.connie.one/end-users/administrators/channels/voice/voicemail/voicemail-options-guide)
+🔗 [Voice Experience Options](https://docs.threadconnect.com/end-users/administrators/channels/voice/voicemail/voicemail-options-guide)
 
 ---
 
@@ -198,9 +198,9 @@ The latest Connie features and improvements — newest first. Each item links to
 
 **What changed:** When a call is ringing and nobody can take it, an agent can now send that caller **straight to voicemail** from the task card — instead of leaving them holding. The message comes back to the queue like any other voicemail, with the caller's details attached. It ends the call for the whole team, so Connie asks for confirmation first.
 
-<div className="wn-media"><a href="https://docs.connie.one/img/whats-new/agent-send-to-voicemail.png" target="_blank" rel="noopener noreferrer"><img src="https://docs.connie.one/img/whats-new/agent-send-to-voicemail.png" alt={"A ringing call in Connie showing the new Send to Voicemail button beside the green answer and red decline buttons"} title="Click to see it full size" loading="lazy" /></a></div>
+<div className="wn-media"><a href="https://docs.threadconnect.com/img/whats-new/agent-send-to-voicemail.png" target="_blank" rel="noopener noreferrer"><img src="https://docs.threadconnect.com/img/whats-new/agent-send-to-voicemail.png" alt={"A ringing call in Connie showing the new Send to Voicemail button beside the green answer and red decline buttons"} title="Click to see it full size" loading="lazy" /></a></div>
 
-🔗 [Sending a Caller to Voicemail](https://docs.connie.one/end-users/staff-agents/handling-tasks/handling-calls/send-to-voicemail) · [Turning it on (administrators)](https://docs.connie.one/end-users/administrators/channels/voice/voicemail/agent-send-to-voicemail)
+🔗 [Sending a Caller to Voicemail](https://docs.threadconnect.com/end-users/staff-agents/handling-tasks/handling-calls/send-to-voicemail) · [Turning it on (administrators)](https://docs.threadconnect.com/end-users/administrators/channels/voice/voicemail/agent-send-to-voicemail)
 
 ---
 
@@ -208,9 +208,9 @@ The latest Connie features and improvements — newest first. Each item links to
 
 **What changed:** Agents can now **hand off** a voicemail, fax, or form task to an **outside partner organization** — Connie emails them the recording + transcript (or the PDF) as a referral. (Async tasks can also be **transferred in-network** to another Connie queue.)
 
-<div className="wn-media"><a href="https://docs.connie.one/img/whats-new/out-of-network-task-handoffs.png" target="_blank" rel="noopener noreferrer"><img src="https://docs.connie.one/img/whats-new/out-of-network-task-handoffs.png" alt={"Connie task header — the new Out-of-Network Task Hand Off button, alongside the in-network Transfer and the Parking Lot"} title="Click to see it full size" loading="lazy" /></a></div>
+<div className="wn-media"><a href="https://docs.threadconnect.com/img/whats-new/out-of-network-task-handoffs.png" target="_blank" rel="noopener noreferrer"><img src="https://docs.threadconnect.com/img/whats-new/out-of-network-task-handoffs.png" alt={"Connie task header — the new Out-of-Network Task Hand Off button, alongside the in-network Transfer and the Parking Lot"} title="Click to see it full size" loading="lazy" /></a></div>
 
-🔗 [Handing Off Tasks](https://docs.connie.one/end-users/staff-agents/handing-off-tasks)
+🔗 [Handing Off Tasks](https://docs.threadconnect.com/end-users/staff-agents/handing-off-tasks)
 
 ---
 
@@ -218,7 +218,7 @@ The latest Connie features and improvements — newest first. Each item links to
 
 **What changed:** Connie now has a built-in **contacts directory** — recent contacts, your own personal contacts, and shared team contacts, right inside Connie. Search, view, and **click-to-dial** any contact, and (where transfers are enabled) reach them on a cold or warm transfer.
 
-🔗 [Connie Contacts](https://docs.connie.one/getting-started/feature-library/overview2/contacts#overview)
+🔗 [Connie Contacts](https://docs.threadconnect.com/getting-started/feature-library/overview2/contacts#overview)
 
 ---
 
@@ -226,7 +226,7 @@ The latest Connie features and improvements — newest first. Each item links to
 
 **What changed:** A self-serve, PIN-gated **Demo Task Launcher** that fires real practice tasks — **voicemail, email, fax, and voice** — into a Connie training desk. Pair it to your phone with a quick QR scan and run a hands-on demo or agent-training session in seconds.
 
-<div className="wn-media"><a href="https://docs.connie.one/img/whats-new/connie-demo-task-launcher.gif" target="_blank" rel="noopener noreferrer"><img src="https://docs.connie.one/img/whats-new/connie-demo-task-launcher.gif" alt={"The Demo Task Launcher firing live practice tasks into a Connie agent desktop"} title="Click to see it full size" loading="lazy" /></a></div>
+<div className="wn-media"><a href="https://docs.threadconnect.com/img/whats-new/connie-demo-task-launcher.gif" target="_blank" rel="noopener noreferrer"><img src="https://docs.threadconnect.com/img/whats-new/connie-demo-task-launcher.gif" alt={"The Demo Task Launcher firing live practice tasks into a Connie agent desktop"} title="Click to see it full size" loading="lazy" /></a></div>
 
 ---
 
@@ -234,7 +234,7 @@ The latest Connie features and improvements — newest first. Each item links to
 
 **What changed:** Connie can now give agents a friendly **desktop pop-up** when a new task arrives — so they don't have to watch Connie all day. An admin turns it on for the organization; each agent controls notifications on their own computer.
 
-🔗 [Connie Task Alerts](https://docs.connie.one/end-users/staff-agents/task-alerts)
+🔗 [Connie Task Alerts](https://docs.threadconnect.com/end-users/staff-agents/task-alerts)
 
 ---
 
@@ -246,19 +246,19 @@ The latest Connie features and improvements — newest first. Each item links to
 
 A whole new section, framed as two simple tiers: **Basic** (included with every account) and **Advanced** (the paid, funder-ready layer). Includes a complete, plain-language Basic Reporting guide and a shared Concepts & Glossary.
 
-🔗 [Reporting & Analytics](https://docs.connie.one/reporting-analytics) · [Basic Reporting guide](https://docs.connie.one/reporting-analytics/administrators/basic) · [Glossary](https://docs.connie.one/reporting-analytics/concepts-glossary)
+🔗 [Reporting & Analytics](https://docs.threadconnect.com/reporting-analytics) · [Basic Reporting guide](https://docs.threadconnect.com/reporting-analytics/administrators/basic) · [Glossary](https://docs.threadconnect.com/reporting-analytics/concepts-glossary)
 
 ### ❓ New — a real FAQ system
 
 A clean, click-to-expand accordion FAQ format, now the **standard pattern** across the docs. Three FAQs live: Reporting, Get Support, and Staff Agent.
 
-🔗 [Reporting FAQ](https://docs.connie.one/reporting-analytics/faq) · [Get Support FAQ](https://docs.connie.one/get-support/faq) · [Staff Agent FAQ](https://docs.connie.one/end-users/staff-agents/faq)
+🔗 [Reporting FAQ](https://docs.threadconnect.com/reporting-analytics/faq) · [Get Support FAQ](https://docs.threadconnect.com/get-support/faq) · [Staff Agent FAQ](https://docs.threadconnect.com/end-users/staff-agents/faq)
 
 ### 👥 Improved — role guides, humanized
 
 Each role now opens with a friendly persona and a consistent layout, so Administrators, Supervisors, and Staff Agents each see *their* version of Connie.
 
-🔗 [Administrator](https://docs.connie.one/end-users/administrators/getting-started) · [Supervisor](https://docs.connie.one/end-users/supervisors/overview) · [Staff Agent](https://docs.connie.one/end-users/staff-agents/getting-started)
+🔗 [Administrator](https://docs.threadconnect.com/end-users/administrators/getting-started) · [Supervisor](https://docs.threadconnect.com/end-users/supervisors/overview) · [Staff Agent](https://docs.threadconnect.com/end-users/staff-agents/getting-started)
 
 ### 🗂 Cleaner — this vault's Sprints index
 
@@ -270,7 +270,7 @@ Reverse-chronological (newest on top), with an open/closed status (✓ / ○) at
 
 **What changed:** Reporting query and display updates based on partner feedback — cleaner queries and a clearer at-a-glance view of the numbers that matter.
 
-🔗 [Reporting & Analytics](https://docs.connie.one/reporting-analytics)
+🔗 [Reporting & Analytics](https://docs.threadconnect.com/reporting-analytics)
 
 ---
 
@@ -278,7 +278,7 @@ Reverse-chronological (newest on top), with an open/closed status (✓ / ○) at
 
 **What changed:** A fully updated agent **Parking Lot** — park a conversation you're waiting on, see it in the shared lot, and pick it back up (or close it) cleanly.
 
-🔗 [Your Parking Lot](https://docs.connie.one/end-users/staff-agents/parking-tasks#your-parking-lot)
+🔗 [Your Parking Lot](https://docs.threadconnect.com/end-users/staff-agents/parking-tasks#your-parking-lot)
 
 ---
 
@@ -286,7 +286,7 @@ Reverse-chronological (newest on top), with an open/closed status (✓ / ○) at
 
 **What changed:** Intelligent (canned) responses for chat — insert ready-made replies so agents handle common questions faster and more consistently.
 
-🔗 [Using Canned Responses](https://docs.connie.one/end-users/staff-agents/handling-tasks/handling-chat/using-canned-responses)
+🔗 [Using Canned Responses](https://docs.threadconnect.com/end-users/staff-agents/handling-tasks/handling-chat/using-canned-responses)
 
 
 ---

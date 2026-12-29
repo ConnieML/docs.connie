@@ -107,7 +107,7 @@ git push origin main
 ### 4. Verify Deployment
 
 - **GitHub Pages** automatically rebuilds the site
-- Check https://docs.connie.one in ~2-3 minutes
+- Check https://docs.threadconnect.com in ~2-3 minutes
 - Look for your changes to confirm deployment
 
 ## Content Guidelines

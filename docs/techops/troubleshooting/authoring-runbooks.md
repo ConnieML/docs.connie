@@ -21,7 +21,7 @@ For human authors and AI agents alike. If you're touching docs.connie for the fi
 | Local working tree | `~/projects/connie/rtc/docs.connie/` |
 | Git repo | `github.com/ConnieML/docs.connie` |
 | Branch | `main` (push triggers deploy) |
-| Live site | `https://docs.connie.one` |
+| Live site | `https://docs.threadconnect.com` |
 | Publishing pipeline | GitHub Actions → `gh-pages` branch → GitHub Pages → CNAME → docs.connie.one |
 | Docusaurus version | v3.x |
 
@@ -190,7 +190,7 @@ gh run list --limit 1
 # wait for "completed success" — usually ~2-3 min
 
 # 5. Verify the live URL
-curl -sI https://docs.connie.one/<your-new-path> | head -3
+curl -sI https://docs.threadconnect.com/<your-new-path> | head -3
 # expect: HTTP/2 200
 ```
 
@@ -207,7 +207,7 @@ curl -sI https://docs.connie.one/<your-new-path> | head -3
 Almost always browser cache or CDN propagation. In order:
 
 1. **Check the deploy actually succeeded:** `gh run list --limit 1` should show `completed success`. If it's `failure`, run `gh run view <run-id> --log-failed` and fix.
-2. **Check what's actually deployed:** `curl -sL https://docs.connie.one/<path> | grep -i <expected-content>`. If the content IS in the curl output, the deploy worked — you're seeing browser cache.
+2. **Check what's actually deployed:** `curl -sL https://docs.threadconnect.com/<path> | grep -i <expected-content>`. If the content IS in the curl output, the deploy worked — you're seeing browser cache.
 3. **Hard-refresh the browser:** Cmd+Shift+R (Mac) or Ctrl+Shift+R (Win/Linux). Or open in an incognito window — that bypasses cache instantly.
 4. **CDN propagation:** GitHub Pages CDN typically updates within seconds, but allow up to 5 minutes for global edge nodes.
 
