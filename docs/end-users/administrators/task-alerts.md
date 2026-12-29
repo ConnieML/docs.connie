@@ -33,6 +33,10 @@ Activating here does **not** force pop-ups onto anyone. It simply *enables* the 
 
 ## Activate ThreadConnect Task Alerts {#activate-connie-task-alerts}
 
+:::note Does your Admin page open with a greeting?
+Then you have the new Admin page, and the feature cards below aren't on it. Ask the [ThreadConnect Care Team](/get-support/overview) to turn Task Alerts on or off for you.
+:::
+
 1. In ThreadConnect, open the **Admin** panel — the **Admin** item in the left-hand navigation (the `/admin` section).
 2. You'll see a list of feature cards, each with an on/off toggle.
 3. Find the card named **"Browser notification."**

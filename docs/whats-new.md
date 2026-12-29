@@ -16,6 +16,20 @@ The latest Connie features and improvements — newest first. Each item links to
 
 ---
 
+## 2026-12-29 · ✨ Light and Dark, and a New Admin Page
+
+**What changed:** You asked for it: staff can now switch ThreadConnect to Dark. One button in the top bar changes the whole screen, ThreadConnect+ included. Administrators also get a new Admin page when they sign in. It is live for Nevada Senior Services.
+
+- **Your choice, remembered:** click the moon for Dark and the sun for Light. It only changes your own screen.
+- **Easier to read:** notices at the top of the screen and the selected task are clearer in both Light and Dark.
+- **The Admin page at a glance:** is the office open, when is the next closure, who is signed in, and announcements.
+
+![The same ThreadConnect screen in Light and in Dark](https://docs.connie.one/img/whats-new/light-and-dark.png)
+
+🔗 [Light and Dark guide](https://docs.connie.one/end-users/staff-agents/light-and-dark)
+
+---
+
 ## 2026-12-28 · ⚡ Event RSVPs Without the Busywork
 
 **What changed:** In the ThreadConnect App, a plain RSVP to an event now simply saves the person's place. Staff get a task only when somebody needs them: a question, a call wanted, an approval, or a place that opened for someone we can't text. It is live for Nevada Senior Services in internal testing.

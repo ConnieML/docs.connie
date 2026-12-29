@@ -5,6 +5,20 @@
   "feed_url": "https://docs.connie.one/whats-new.json",
   "items": [
     {
+      "id": "threadconnect:2026-12-29:light-and-dark-and-a-new-admin-page",
+      "title": "Light and Dark, and a New Admin Page",
+      "date_published": "2026-12-29T00:00:00Z",
+      "tags": [
+        "✨"
+      ],
+      "content_text": "You asked for it: staff can now switch ThreadConnect to Dark. One button in the top bar changes the whole screen, ThreadConnect+ included. Administrators also get a new Admin page when they sign in. It is live for Nevada Senior Services.",
+      "url": "https://docs.connie.one/end-users/staff-agents/light-and-dark",
+      "_changelog": {
+        "project": "threadconnect",
+        "kind": "New"
+      }
+    },
+    {
       "id": "threadconnect:2026-12-28:event-rsvps-without-the-busywork",
       "title": "Event RSVPs Without the Busywork",
       "date_published": "2026-12-28T00:00:00Z",
