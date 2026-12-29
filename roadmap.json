@@ -69,6 +69,15 @@
         "stage": "later",
         "asked_by_staff": false
       }
+    },
+    {
+      "id": "threadconnect:roadmap:calendar-view-for-events-in-the-community-app",
+      "title": "Calendar view for events in the community app",
+      "content_text": "People using the community app can see upcoming events laid out on a calendar, as well as in a list.",
+      "_roadmap": {
+        "stage": "later",
+        "asked_by_staff": true
+      }
     }
   ]
 }
