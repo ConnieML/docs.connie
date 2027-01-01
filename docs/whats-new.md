@@ -18,13 +18,14 @@ The latest ThreadConnect features and improvements — newest first. Each item l
 
 ## 2027-01-01 · ✨ New Program Pages in the ThreadConnect App
 
-**What changed:** The app is warmer and simpler to use. Each program now has its own picture and its own button to ask for it. This is Prototype 3.4, live for Nevada Senior Services in internal testing.
+**What changed:** The app is warmer and simpler to use. Each program now has its own picture and its own button to ask for it. This is Prototype 3.4.1, live for Nevada Senior Services in internal testing.
 
 - **Art for every program:** Adult Day Care, In Home Services, Hospital 2 Home and RAMP Home Modifications each have a picture in the same style as the home screen.
-- **Ask for a program by name:** press the button on its page, and staff see which program the person asked for.
+- **Ask for a program by name:** press the button on its page, and staff see which program the person asked for, whatever they answer next.
 - **Kinder words, fewer steps:** a new welcome, clearer buttons, and help on one line.
 - **The first question is who the help is for:** in the app, by text and on a call.
 - **Clearer for staff:** when a question wasn't asked, the request says so and why.
+- **Always up to date:** the app shows the newest version each time you open it, and its version is at the bottom of the home screen. The Events button always shows, even when nothing is scheduled.
 
 <div className="wn-media"><a href="https://docs.threadconnect.com/img/whats-new/community-access-program-art.jpg" target="_blank" rel="noopener noreferrer"><img src="https://docs.threadconnect.com/img/whats-new/community-access-program-art.jpg" alt={"The new art for four programs: painting together at a day center, cooking at home with a helper, coming home from the hospital, and a new ramp at the front door"} title="Click to see it full size" loading="lazy" /></a></div>
 
