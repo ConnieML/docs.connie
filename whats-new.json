@@ -5,6 +5,27 @@
   "feed_url": "https://docs.connie.one/whats-new.json",
   "items": [
     {
+      "id": "threadconnect:2027-01-01:new-program-pages-in-the-threadconnect-app",
+      "title": "New Program Pages in the ThreadConnect App",
+      "date_published": "2027-01-01T00:00:00Z",
+      "tags": [
+        "✨"
+      ],
+      "content_text": "The app is warmer and simpler to use. Each program now has its own picture and its own button to ask for it. This is Prototype 3.4, live for Nevada Senior Services in internal testing.",
+      "url": "https://docs.connie.one/app",
+      "_changelog": {
+        "project": "threadconnect",
+        "kind": "New",
+        "media": [
+          {
+            "url": "https://docs.connie.one/img/whats-new/community-access-program-art.jpg",
+            "alt": "The new art for four programs: painting together at a day center, cooking at home with a helper, coming home from the hospital, and a new ramp at the front door"
+          }
+        ]
+      },
+      "image": "https://docs.connie.one/img/whats-new/community-access-program-art.jpg"
+    },
+    {
       "id": "threadconnect:2026-12-29:light-and-dark-and-a-new-admin-page",
       "title": "Light and Dark, and a New Admin Page",
       "date_published": "2026-12-29T00:00:00Z",
