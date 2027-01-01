@@ -14,6 +14,7 @@ This section is only about the app, and the pages your staff use to run it. Ever
 ## For staff
 
 - [**Events and messages**](/app/staff/events-and-messages): plan an event, tell people about it, and see who's coming.
+- [**Requests from the app**](/app/staff/requests-from-the-app): read a request for help, and know what each line means.
 
 :::note
 The app is new, and it is switched on for one organization at a time. To ask about yours, [contact support](/get-support/overview).
